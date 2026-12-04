@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <blocks>
-  <block id="f282b1ca0090a5b43997888b90926fdd" category="summary">이 기술 보고서에서는 NetApp ONTAP를 사용한 업계 솔루션 및 권장 사례를 개괄적으로 설명합니다</block>
-  <block id="0fa7990fb9bf5e1fa283be0a561304a6" category="doc">산업 솔루션 기술 보고서</block>
-  <block id="26ae15834646723cf4e06c663b022301" category="paragraph">NetApp은 전략적 파트너십을 기반으로 더욱 강화된 산업별 데이터 스토리지 솔루션을 통해 중요한 비즈니스 과제를 해결합니다.</block>
-  <block id="81f1b99be9951f3725aa3dd62766099e" category="section-title">EDA</block>
-  <block id="9f6aab3394fa8b4a4f3eb0e262dd21db" category="inline-link-macro">ONTAP의 전자 설계 자동화 모범 사례</block>
-  <block id="3a1fdccffa19c5f75d7d0b2a93f15be5" category="paragraph"><block ref="2e8967ffa6047b33da404da465d1bcb8" category="inline-link-macro-rx"></block>
-EDA FlexGroup(전자 설계 자동화) 워크로드를 위한 NetApp ONTAP의 권장 사례 및 구현 팁에 대해 알아보십시오. 이 볼륨은 EDA 환경에서 메타데이터 오버헤드가 높은 워크로드를 처리하는 데 이상적입니다.</block>
-  <block id="4ee2a6c7bb7c40af94c5a15dbf7eb673" category="section-title">의료</block>
-  <block id="d2c6faba375945c91d8cf73d6f6ca162" category="inline-link-macro">Epic의 NetApp 모범 사례</block>
-  <block id="763c6d557424cd5410b097e2ef5ad14f" category="paragraph"><block ref="062fe4e0bf537e79be483776e016a832" category="inline-link-macro-rx"></block>
-Epic은 의료 업계를 위한 소프트웨어를 만듭니다. NetApp 스토리지를 Epic 소프트웨어 환경과 통합하는 권장 사례에 대해 알아보십시오.</block>
-  <block id="9b1eab3e2899aca826b58a36a874e5b0" category="inline-link-macro">대형 병원의 FlexPod-Epic</block>
-  <block id="18f58e71750388907b31229ac6ebd222" category="paragraph"><block ref="e78b211429277e404b3d491603512f3a" category="inline-link-macro-rx"></block>
-대형 병원용 FlexPod 솔루션에서 EHR을 설정하는 데 대한 스토리지 레이아웃 및 모범 사례와 함께 Intersystem 데이터베이스를 통한 전자 의무 기록(EHR) 애플리케이션의 필요성을 입증하는 FlexPod의 엔드 투 엔드 성능 기능에 대해 알아보십시오.</block>
   <block id="6d263f04aad3f85fa2e7faaee5ac4e9d" category="summary">이 기술 보고서에서는 NetApp ONTAP의 FlexCache 및 FlexGroup 볼륨을 개괄적으로 비롯하여 모범 사례 권장사항을 제공합니다</block>
   <block id="3b4e058a74be4665fcca8ff48d6dc163" category="paragraph">NetApp NAS 솔루션은 데이터 관리를 단순화하며 비용을 최적화하는 동시에 규모 확장에 대비할 수 있도록 지원합니다. ONTAP NAS 솔루션은 유니파이드 아키텍처 내에서 무중단 운영과 검증된 효율성, 무한한 확장성을 제공합니다. ONTAP을 기반으로 하는 스케일아웃 NAS는 대규모 ONTAP 에코시스템을 활용하여 혁신을 주도하고 공격적인 미래 혁신을 위한 비전을 실현할 수 있습니다.</block>
   <block id="56674dc1c3b7f21d2e8981a01422e234" category="inline-link-macro">ONTAP FlexCache 볼륨</block>
@@ -324,7 +310,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="91d998bab304adb0fd27858a4295dcac" category="section-title">ONTAP 사이버 소산</block>
   <block id="fc46505b6029ab4d0e386a4540afeecd" category="paragraph"><block ref="79305a8b61b53acc892506e6bcd6f49f" category="inline-link-macro-rx"></block> NetApp의 ONTAP 기반 사이버 저장소는 가장 중요한 데이터 자산을 보호하는 포괄적이고 유연한 솔루션을 제공합니다. ONTAP은 강력한 강화 방법론을 통해 논리적 공기 흐름을 활용하여 진화하는 사이버 위협에 맞서 복원력을 갖춘 격리된 보안 스토리지 환경을 만들 수 있도록 지원합니다. ONTAP을 사용하면 스토리지 인프라의 민첩성과 효율성을 유지하면서 데이터의 기밀성, 무결성, 가용성을 보장할 수 있습니다.</block>
   <block id="7d561ff1da15ec2093387d3679da3eb8" category="paragraph">이러한 기술 보고서는 제품 설명서에 대해 자세히 <block ref="9caf0d21f047a5bbe99f0781b871b34b" category="inline-link-macro-rx"></block>설명합니다.</block>
-  <block id="6c69d4f99413bb5a9b156a25d2cf986b" category="paragraph">ONTAP은 많은 엔터프라이즈 애플리케이션 및 데이터베이스 기술을 위한 데이터 관리 및 데이터 보호의 기초입니다. 다음 기술 보고서는 Microsoft SQL Server, MySQL, Oracle, PostgreSQL, SAP HANA 및 Epic에 대한 NetApp 권장 사례 및 구현 절차에 대한 지침을 제공합니다.</block>
   <block id="6e2e380abc17b356c021c6eaedfcbe7b" category="paragraph"><block ref="dda11880c15064cc2934ea0825cc3c19" category="inline-link-macro-rx"></block> 스토리지 관리자 및 데이터베이스 관리자가 ONTAP 스토리지에 Microsoft SQL Server를 성공적으로 구축하는 방법에 대해 알아보십시오.</block>
   <block id="26f069297e02e5ad6ecf9f64cc484c7a" category="paragraph"><block ref="af2bfb7e3ab22f5d266a0c806a1d07ac" category="inline-link-macro-rx"></block> MariaDB 및 Percona를 포함한 MySQL과 그 변종은 많은 엔터프라이즈 애플리케이션에 널리 사용되고 있습니다. 이러한 애플리케이션은 글로벌 소셜 네트워킹 사이트, 대규모 전자 상거래 시스템, 수천 개의 데이터베이스 인스턴스를 포함하는 SMB 호스팅 시스템에 이르기까지 다양합니다. ONTAP에서 MySQL을 배포하기 위한 구성 요구 사항 및 튜닝 및 스토리지 구성에 대한 지침을 알아보십시오.</block>
   <block id="b0a39641283aacead2a426fbdc2bbfd0" category="paragraph"><block ref="188684da2e037979155870e39852328b" category="inline-link-macro-rx"></block> 스토리지 관리자 및 데이터베이스 관리자가 ONTAP 스토리지에서 Oracle을 성공적으로 구축할 수 있도록 지원하는 권장 사례에 대해 알아보십시오.</block>
@@ -334,12 +319,7 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="34d927a46becf135a2aec2255adb426c" category="paragraph"><block ref="e2f1db1f1e1924e4a7f681f4ed50f9a6" category="inline-link-macro-rx"></block> PostgreSQL에는 PostgreSQL, PostgreSQL Plus 및 EDB Postgres Advanced Server(EPAS)를 포함하는 변형이 제공됩니다. PostgreSQL은 일반적으로 다중 계층 애플리케이션을 위한 백엔드 데이터베이스로 구축됩니다. 일반적인 미들웨어 패키지(PHP, Java, Python, Tcl/Tk, ODBC, 또한 JDBC는 오픈 소스 데이터베이스 관리 시스템에서 널리 사용되고 있습니다. ONTAP에서 PostgreSQL을 구축하기 위한 구성 요구 사항과 튜닝 및 스토리지 구성에 대한 지침을 알아봅니다.</block>
   <block id="800794313cc8ab76ce45502a6bb87823" category="admonition">이 문서는 ONTAP 모범 사례 _ 에 대해 이전에 게시된 기술 보고서 _TR-4770: PostgreSQL 데이터베이스를 대체합니다.</block>
   <block id="a82e2a1df9719702aad7724b0723df6a" category="paragraph"><block ref="703f493a3e35d4c40ac02146c0687d3b" category="inline-link-macro-rx"></block> SAP 솔루션의 구성, 관리 및 자동화에 대한 Best Practice는 NetApp SAP 솔루션 페이지에서 확인할 수 있습니다.</block>
-  <block id="e3f530e977d74053c6d70eb84886e756" category="section-title">대단한</block>
-  <block id="351526fb72e0747e1fa795bd0096c575" category="inline-link-macro">ONTAP 기반 Epic 모범 사례</block>
-  <block id="d8a3be24f4544a7166c77d2343f676c2" category="paragraph"><block ref="8b3d4e727ce205aacc125da8a1c6deaa" category="inline-link-macro-rx"></block> 온프레미스와 클라우드에 Epic을 구축하는 데 필요한 모범 사례를 이해하면서 ONTAP에서 적절한 규모로 구축하기 위한 구성 표준을 준수하는 데 필요한 지침을 제공합니다.</block>
-  <block id="a4b81d17e57a0c5c8b3d20fc8f3fb965" category="admonition">이 문서는 이전에 게시된 기술 보고서_TR-3923: Epic_에 대한 NetApp 모범 사례를 대체합니다.</block>
   <block id="672e4842d536a92709590c3949bd3076" category="paragraph">FabricPool 데이터 계층화 솔루션을 사용하면 스토리지 효율성을 위해 애플리케이션을 재설계하는 부담은 줄이면서 플래시 시스템의 전반적인 사용자 환경을 개선할 수 있습니다. FabricPool는 스토리지 설치 공간과 시스템 환경의 관련 비용을 줄여 줍니다. 활성 데이터는 고성능 SSD에 유지됩니다. 비활성 데이터는 스토리지 효율성을 유지하면서 저비용 오브젝트 스토리지로 계층화되어 있습니다.</block>
-  <block id="53f102b306ab1aba43e9e20701dc32f2" category="sidebar">ONTAP에서 성공</block>
   <block id="6393d669ce30abc667ac49b55f562310" category="sidebar">데이터 보호, 재해 복구, 비즈니스 연속성</block>
   <block id="64af762eb6280d5cce6eda4b03a6e65c" category="sidebar">SnapMirror 구성 및 모범 사례</block>
   <block id="0d59051e1739c44ad573da05fecfe0e1" category="sidebar">MetroCluster IP 및 FC</block>
@@ -1859,13 +1839,11 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="3816eff5dc71edf432493884285f8927" category="paragraph"><block ref="3816eff5dc71edf432493884285f8927" category="inline-image-macro-rx" type="image"></block></block>
   <block id="781dece243566cc40191dc6fc3373451" category="section-title">더 이상 물리적 애그리게이트가 없습니다</block>
   <block id="d401e9212d33b4064029b1e5dd87a71e" category="paragraph">Unified ONTAP은 디스크를 RAID 그룹으로 모은 다음, 이를 애그리게이트라고 하는 용량 구조로 결합합니다. 이 애그리게이트는 스토리지에 물리적 용량을 제공하는 방식이며, 최종 사용자에게 데이터를 제공하기 위한 볼륨 생성에 사용 가능한 공간의 경계를 나타냅니다. 모든 노드에는 최소 하나 이상의 애그리게이트가 할당되어야 하며, 각 애그리게이트의 현재 용량 제한은 800TB입니다. 이 제한에 도달하면 더 이상 추가 쓰기 작업을 위한 공간이 없습니다.</block>
-  <block id="ae6c8440e7d944595dcec2843005711e" category="paragraph">물리적 애그리게이트는 용량 관리 어려움을 야기할 수 있습니다. 스토리지 관리자는 클러스터 노드 간 용량 균형을 유지하기 위해 볼륨을 수동으로 재배치해야 하는 경우가 있기 때문입니다. 이러한 어려움은 스케일아웃 볼륨 아키텍처(예: FlexGroup 볼륨)를 활용할 때 더욱 커질 수 있습니다. 또한 애그리게이트는 크기, 디스크 개수, 디스크 유형 등이 다양할 수 있으며, 이로 인해 노드 간 이동 시 성능 차이가 발생할 수 있습니다.</block>
   <block id="4503d79038e30b8974f72d5fa63c4bb9" category="paragraph"><block ref="4503d79038e30b8974f72d5fa63c4bb9" category="inline-image-macro-rx" type="image"></block></block>
   <block id="9a3db5c6c4c195d33ae99730b50f8ad6" category="paragraph"><block ref="9a3db5c6c4c195d33ae99730b50f8ad6" category="inline-image-macro-rx" type="image"></block></block>
   <block id="92d913448f8a1543799469519bc2f13a" category="section-title">NVRAM이 직접 연결에서 스위치드 복제로 이동했습니다</block>
   <block id="d7197a4624315c9a1c687f9271d5823b" category="paragraph">ONTAP는 클러스터로 들어오는 쓰기 작업을 보호하기 위해 NVRAM을 임시 저장소로 사용합니다. ONTAP 클러스터의 각 노드에는 배터리로 백업되는 NVRAM 카드가 있습니다. 클라이언트에서 볼륨으로 쓰기 작업이 전송되면 먼저 NVRAM에 저장됩니다. NVRAM이 가득 차거나 10초 타이머가 만료되면(둘 중 먼저 발생하는 경우) NVRAM 내용이 디스크에 기록됩니다. 이를 정합성 보장 지점이라고 합니다.</block>
   <block id="b17914f5928b49cb4b484744f39d8853" category="paragraph">NVRAM 콘텐츠는 HA 쌍 간에 지속적으로 복제되므로 데이터 정합성을 더욱 효과적으로 보호할 수 있습니다. 노드 장애가 발생하더라도 NVRAM 콘텐츠는 정상 노드에 보존되어 디스크에 커밋되기 때문입니다.</block>
-  <block id="771b260e89b0efcf86e4bc48907430a8" category="paragraph">통합 ONTAP 클러스터에서 HA 쌍 간의 NVRAM 카드는 서로 직접 연결됩니다. NetApp AFX는 NVRAM 복제를 백엔드 클러스터 네트워크로 이동합니다. 결과적으로 HA 파트너 노드는 노드 간 엄격한 거리 제한을 받지 않습니다. 대신 HA 쌍은 이더넷 최대 거리까지 떨어져 있을 수 있습니다.</block>
   <block id="78e7cf70eb47a4179564a39f1253a682" category="paragraph"><block ref="78e7cf70eb47a4179564a39f1253a682" category="inline-image-macro-rx" type="image"></block></block>
   <block id="6231bda7ea6446ef60276df0aaa888d8" category="section-title">가용 영역 내의 모든 디스크에 기록된 데이터</block>
   <block id="516c2369acc04f856949012d18e720f1" category="paragraph">NetApp AFX는 디스크 소유권 개념을 없애고 물리적 애그리게이트 구조를 ONTAP에서 관리하는 가상화된 접근 방식으로 전환하여, 클러스터에 구매한 용량을 클러스터에 연결된 모든 노드에서 사용할 수 있도록 합니다. AFX를 사용하면 노드:볼륨 소유권과 관계없이 모든 노드가 Storage Availability Zone의 모든 디스크에 쓰기 작업을 수행할 수 있습니다. 쓰기 작업은 여전히 NVRAM을 통한 경로를 거치므로 노드에는 여전히 볼륨 소유권 개념이 있지만, 해당 데이터는 사용 가능한 용량 내 어디에든 저장될 수 있습니다. 즉, 더 많은 디스크가 단일 워크로드에 참여할 수 있어 성능 향상 효과를 얻을 수 있습니다.</block>
@@ -1877,23 +1855,13 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="c6a3082e513cda699b81237e7ab60f4f" category="paragraph">AFX 클러스터에 노드가 추가됨에 따라 워크로드에 더 많은 CPU, RAM 및 네트워크 리소스가 제공됩니다. 이러한 리소스가 환경에 통합됨에 따라 성능 향상은 선형적으로 나타납니다. 아래 그림은 노드가 추가됨에 따라 성능이 어떻게 향상되는지 보여줍니다.</block>
   <block id="cae540f9bda5aade1e3852c5a9da33b3" category="paragraph"><block ref="cae540f9bda5aade1e3852c5a9da33b3" category="inline-image-macro-rx" type="image"></block></block>
   <block id="b67e58d94881a7f1a524daa280ef1472" category="section-title">더 큰 RAID 그룹, 더 적은 패리티 드라이브</block>
-  <block id="cc8f9a98f730c7c7965b6f14302533cf" category="paragraph">ONTAP는 RAID 그룹, 특히 디스크 장애 발생 시 3중 패리티 보호 기능을 제공하는 RAID-TEC을 통해 디스크의 데이터 보호와 성능을 결합한 솔루션을 제공합니다. RAID-TEC은 RAID 그룹에서 최대 3개의 동시 드라이브 장애를 견딜 수 있습니다. 통합 ONTAP에서 RAID 그룹은 최대 28개의 디스크를 지원하며, 이 중 3개는 패리티에 사용되고 1개는 예비 드라이브로 예약됩니다. 결과적으로 28개 드라이브 중 24개가 데이터 처리/RAID 스트라이프에 사용됩니다.</block>
   <block id="e07986240c9c625d10beb4079d016655" category="paragraph"><block ref="e07986240c9c625d10beb4079d016655" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="366ad670cfd7fc0e6385c0a9ca112bdd" category="paragraph">NetApp AFX는 여전히 RAID-TEC를 활용하지만, RAID 그룹 크기를 96개 드라이브로 늘리는 동시에 패리티 드라이브 3개와 예비 드라이브 1개만 필요로 합니다. 더 큰 RAID 그룹은 전반적인 성능을 향상시키며, SSD의 낮은 고장률, 더 많은 드라이브에 걸쳐 작업이 더욱 균등하게 분산되는 점, 그리고 NetApp AFX의 패리티에서 데이터 드라이브 재구축 기능 개선을 통해 드라이브 장애 노출을 최소화합니다.</block>
   <block id="97cf9f92a42ca2ebab03bbae532f68f9" category="paragraph"><block ref="97cf9f92a42ca2ebab03bbae532f68f9" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="a062997d68fc995a355c98224d61646d" category="paragraph">다음 표는 드라이브 크기가 다양한 통합 ONTAP 및 NetApp AFX 시스템의 84개 디스크에 대해 사용 가능한 원시 용량을 대략적으로 나타낸 것입니다.</block>
   <block id="ec8691da9bf60fda22f12e08033d054b" category="cell">드라이브 크기</block>
   <block id="ac42a71dfe464f09e55a57f84ceb163f" category="cell">대략적인 원시 용량(통합)</block>
   <block id="46cc5fb7e0299e674d5da41e0dad3a1f" category="cell">대략적인 원시 용량(AFX)</block>
   <block id="1f04a7c587f50d269f44d43229c966ac" category="cell">15.3 TB</block>
-  <block id="9a2d1eca7e54938f79761d06b7caaf18" category="cell">~1101.6TB</block>
-  <block id="5e741ceec539284f7a96b67008f0e517" category="cell">~1224TB (+122.4TB)</block>
   <block id="655a8069a585e15310fa0928303b0b11" category="cell">30.6 TB</block>
-  <block id="73eb8a9754f5ecc61ce25d2e8e371989" category="cell">~2203.2TB</block>
-  <block id="94349b8d5b0340bcb0458995ee9ab770" category="cell">~2448TB (+244.7TB)</block>
-  <block id="9257d41133566970b9f900427eddfca7" category="cell">60.1 TB</block>
-  <block id="fdb85d8d2f1b660e9094464753645daf" category="cell">~4327.2TB</block>
-  <block id="90dcf605a76adf0ffd1f6ffdcf98ea1c" category="cell">~4808TB (+480.8TB)</block>
   <block id="5e06c034fcb9929c3a3d307a69120d13" category="section-title">디스크 장애 재구축 시간 단축</block>
   <block id="52a19c534c80db30c7d17f69cea22f5a" category="paragraph">통합 ONTAP에서 각 노드는 스토리지 스택의 디스크 하위 집합을 소유합니다. 즉, 해당 노드는 소유한 디스크에만 쓰기 작업을 수행할 뿐만 아니라 디스크 장애 발생 시 디스크 재구축은 단일 노드에서만 처리됩니다.</block>
   <block id="4fe53f7fa4a2c86a19a25367bbcd3261" category="paragraph">NetApp AFX는 디스크 소유권이 필요하지 않습니다. 따라서 필요한 경우 단일 노드에서 모든 드라이브에 쓰기 작업을 수행할 수 있습니다. 또한 드라이브를 패리티 기반으로 재구축해야 할 경우 클러스터의 모든 노드가 참여하므로 단일 노드에서만 재구축해야 하는 경우보다 훨씬 빠르게 드라이브를 재구축할 수 있습니다.</block>
@@ -1911,13 +1879,8 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="079395b0c979d0b54fc2b1c99f54e40e" category="paragraph">ONTAP 9.19.1부터 AFX는 스토리지 가용 영역 수준에서 전역 중복 제거 도메인을 지원하므로 클러스터 스토리지 풀의 모든 중복 블록이 동일하게 처리됩니다.</block>
   <block id="f83df156391f38ff73d1a49f6a8425e6" category="paragraph"><block ref="f83df156391f38ff73d1a49f6a8425e6" category="inline-image-macro-rx" type="image"></block></block>
   <block id="c1da2d4d510103b46e423190aacd1d6b" category="paragraph">NetApp AFX는 고성능 NAS 및 객체 워크로드, 특히 AI 학습 및 추론 분야에 최적화되어 있습니다(단, 이에 국한되지는 않습니다). NetApp AFX를 설계하면서 ONTAP의 일부 기능을 비활성화하기로 결정했습니다.</block>
-  <block id="763ebb6b2480e502c5034139361bcc1d" category="list-text">고성능 NAS 및 객체에 중점을 두기 때문에 블록 워크로드가 NetApp AFX 솔루션에서 제거되었습니다. FCP, iSCSI 또는 NVMe 데이터 프로토콜은 지원되지 않으며 블록 프로토콜을 추가할 계획도 없습니다.</block>
-  <block id="ee62ec9079a51f3f2d61fb5c219e4c5b" category="list-text">분산(Disaggregated)은 분리(de-aggregated)와 동의어로, (적어도 물리적 스토리지 관리 개념으로서의) 애그리게이트가 제거되었음을 의미합니다. 물리적 애그리게이트를 제거하면 ONTAP에서 용량 관리가 간소화될 뿐만 아니라 단일 용량 풀을 구성할 수 있는 메커니즘이 제공됩니다.</block>
-  <block id="66eaa41609136e6dddf23584334de66b" category="list-text">애그리게이트가 제거됨에 따라 애그리게이트 관련 기능도 함께 제거됩니다. 예를 들어 Metrocluster는 사이트 장애 조치 기능을 위해 애그리게이트 수준 미러링을 활용합니다. 따라서 Metrocluster도 NetApp AFX에서 제거됩니다. 사이트 장애 조치 기능은 ONTAP 9.19.1GA에 포함된 새로운 SnapMirror Active-Sync for NAS 기능을 통해 제공됩니다.</block>
-  <block id="9dcccb917097dd0eb877aa03be34ec0d" category="list-text">FabricPool이라는 콜드 데이터 계층화 기능은 애그리게이트별로 제공되므로 현재 NetApp AFX에서는 사용할 수 없습니다.</block>
   <block id="144508c60f3cca56510b134fc12e757f" category="list-text">기능 제거는 CLI/GUI/REST API 변경을 의미하기도 하므로, 더 이상 지원되지 않는 기능에 대한 모든 명령이나 API 호출도 제거됩니다.</block>
   <block id="900a913e531c8157d7a2f4a97608dc94" category="list-text">ZAPI는 현재 NetApp AFX에서 사용할 수 없습니다.</block>
-  <block id="e89ad37d68f36cce38303bc48e8c2fe6" category="list-text">가상화를 위한 NFS 복사 오프로드(FlexGroup 볼륨의 세분화된 데이터 분산 기능만 해당)</block>
   <block id="cea3622035a3726dec586cdf9fabcb7a" category="paragraph">일반적으로 NetApp AFX 관리는 클러스터 관리에 사용되는 메커니즘을 변경하지 않습니다. 관리자는 여전히 CLI, GUI 및 REST API를 활용하여 클러스터에 로그인하고 구성할 수 있습니다. 하지만 NetApp AFX는 스토리지 관리 작업 방식을 개선할 수 있는 기회를 제공했습니다.</block>
   <block id="85e6f6e2e02603e4a6c37196e99d68e7" category="paragraph">NetApp AFX 스토리지 가용 영역은 노드 및 애그리게이트 기반 접근 방식에서 클러스터 전체에서 사용할 수 있는 단일 용량 풀로 관리 엔드포인트를 줄여줍니다. 볼륨 크기가 증가하거나 감소함에 따라 ONTAP는 스토리지 가용 영역에서 용량을 자동으로 빌리고 반환합니다.</block>
   <block id="ddeb7090eb04d100bcabff49f47b2bef" category="paragraph">이러한 이유로 스토리지 관리자는 더 이상 최대 24개 노드와 수백 개의 애그리게이트에 걸쳐 사용 가능한 여유 공간을 찾고 관리하는 데 신경 쓸 필요가 없습니다. 이제 용량을 관리하고 확인하는 곳은 단 한 곳뿐입니다.</block>
@@ -1957,7 +1920,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="f4fc3de86ca2cfb935e3654982a071f7" category="paragraph">NetApp AFX를 사용하면 노드 장애 조치가 몇 가지 다른 동작을 보입니다.</block>
   <block id="24022ceee408d3203176347908930139" category="list-text">노드는 디스크를 소유하지 않고 물리적 애그리게이트도 없으므로 노드 페일오버 시 이러한 리소스를 전송할 필요가 없습니다. 대신 네트워크 인터페이스와 볼륨 소유권만 다른 노드로 이전됩니다.</block>
   <block id="df3c61e5011c2a4bf3653943bf19facd" category="list-text">NVRAM 커밋은 여전히 발생하지만, 직접 연결 대신 HA 네트워크를 통해 이루어집니다.</block>
-  <block id="3f00142197623951c75f031677fae1ca" category="list-text">볼륨이 파트너 노드로 초기 페일오버를 수행하면 AFX는 클러스터 내의 다른 생존 노드에 볼륨을 재분배합니다. 이는 제로 카피 볼륨 이동을 통해 가능합니다.</block>
   <block id="8cd05b85f2b4bd52b4b6edf36b87ce19" category="list-text">노드가 복구되면 볼륨은 원래 노드로 다시 이동합니다.</block>
   <block id="41bd83ace55be554661db9fc03871f1c" category="paragraph">NetApp AFX는 클러스터의 노드 간 성능 균형을 유지하여 비교적 균등한 사용률을 유지하므로, 장애 조치가 발생하고 볼륨이 재분배될 때 클러스터 전체의 노드 사용률은 거의 동일해야 합니다.</block>
   <block id="39b85b5ad4be02ac1409885db340a7b7" category="paragraph"><block ref="39b85b5ad4be02ac1409885db340a7b7" category="inline-image-macro-rx" type="image"></block></block>
@@ -1979,7 +1941,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="8de9c92500473b4cc61cc63f0674d137" category="section-title">클러스터 규모 및 확장</block>
   <block id="2d3b718fe0fcdd1df07d2b10f7c3d671" category="paragraph">Unified ONTAP 클러스터는 최대 24개의 노드를 지원하며, 추가되는 각 노드에는 시스템 기능 및 데이터 서비스를 위한 디스크가 반드시 포함되어야 합니다. 디스크 쉘프는 클러스터에 추가할 수 있지만, 클러스터 크기가 24개 노드이든 관계없이 항상 단일 HA 쌍에 연결되고 단일 노드에서만 소유됩니다. 즉, 성능만 필요한 경우에도 클러스터에 용량이 추가되며, 이러한 성능 증가는 대부분 새 노드가 소유하는 특정 디스크 세트로 제한됩니다. 결과적으로 반드시 필요하지 않은 추가 용량이 발생할 수 있습니다.</block>
   <block id="c4a4c82146f47c5e36d4e06952cdceb8" category="paragraph"><block ref="c4a4c82146f47c5e36d4e06952cdceb8" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="bf82343460988dd7ef911e977c0764d1" category="paragraph">NetApp AFX는 클러스터에 대해 더 큰 규모를 지원합니다. 9.19.1부터 AFX 클러스터는 단일 클러스터에서 최대 32개의 노드에 도달할 수 있습니다. 그리고 모든 노드가 모든 디스크를 보고 액세스할 수 있으므로, 모든 노드는 해당 드라이브의 성능과 용량(ONTAP 9.19.1 기준 최대 32PB)을 공유할 수 있어 리소스가 고립되는 일이 없습니다. 볼륨 이동에는 복사가 필요하지 않으므로, ONTAP은 새로 추가된 노드로 볼륨을 자동으로 이동시켜 노드 활용도를 고르게 분산시키고, 용량은 Storage Availability Zone을 통해 고르게 분배됩니다.</block>
   <block id="d5c61e3d2402ccf375fc5286240234f7" category="paragraph"><block ref="d5c61e3d2402ccf375fc5286240234f7" category="inline-image-macro-rx" type="image"></block></block>
   <block id="7e82addb42172e38d87e681b0c654291" category="section-title">루트 볼륨 변경</block>
   <block id="8a6003cd7ce55dca1f4bb3bf66285755" category="paragraph">NetApp ONTAP에서 각 노드에는 루트 볼륨이 할당되며, 이 볼륨은 로그 파일, 부팅 이미지, 코어 파일, 클러스터 데이터베이스 등과 같은 시스템별 파일 및 기능에 사용됩니다.</block>
@@ -2011,7 +1972,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="962bc0f988d9a6b087f2e852d024b921" category="paragraph">NetApp AFX는 모든 디스크 셸프를 모든 노드에 제공합니다. 각 셸프에는 16개의 100GB RoCE 지원 인터페이스가 있는 모듈이 포함되어 있어 셸프당 허용되는 총 성능을 향상시킵니다. 따라서 여러 노드가 동일한 디스크 세트에 읽기/쓰기 작업을 수행하여 단일 셸프의 성능을 최대한 활용할 수 있습니다.</block>
   <block id="81517b0fa3a8d75c3583bca55033c957" category="section-title">벤치마크 결과</block>
   <block id="5fb3d68ef18b7e2fc36d57ce8a8e106a" category="paragraph">다음 섹션에서는 아래 구성 매개변수를 사용하는 NetApp AFX 클러스터의 벤치마크 결과를 다룹니다.</block>
-  <block id="3e6a751b39e6b30cc5ad600e2e6371be" category="list-text">4개 노드, 4개 데이터 인터페이스</block>
   <block id="85d0f94acd6137c52384e071c0beb76b" category="list-text">NFSv4.2(pNFS, 세션 트렁킹)</block>
   <block id="e9db3004828d9514fafc57881dfbdbd2" category="list-text">FlexGroup 볼륨</block>
   <block id="4c4ae09914e5fd587c43d091395a2882" category="inline-link-macro">ElBencho</block>
@@ -2020,7 +1980,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="cc2b3a45b47a8b9d004c234fb92d3fcb" category="list-text">읽기: elbencho --hosts=x.x.x.[y-z] -r -b 256k -t 80 --lat --iodepth 2 --direct -s 600g --infloop /fio_vol1/</block>
   <block id="dca1eed7465e9cf14f5a6055d8f663f8" category="list-text">Cisco C240 M8 서버 4대, 2포트 * 200GbE CX-7 카드, 80개 스레드</block>
   <block id="683511573a30f6287e69ad2c0d011547" category="list-text">NFS 마운트 옵션: rw,vers=4.2,rsize=1048576,wsize=1048576,trunkdiscovery,proto=tcp</block>
-  <block id="02dd924970d34986c36fe30c00c8f15b" category="paragraph">위 구성은 4노드 클러스터에서 사용 가능한 최대 읽기 속도(~134GB/s)에 매우 근접했으며, 노드당 허용된 최대 쓰기 속도(40GB/s)에 정확히 도달했습니다.</block>
   <block id="0629dec3ceb906c03be375c8f9507b0a" category="inline-image-macro">x_그림 3</block>
   <block id="b3e70719e8aabc3e0c318726c98b0cbb" category="paragraph"><block ref="b3e70719e8aabc3e0c318726c98b0cbb" category="inline-image-macro-rx" type="image"></block></block>
   <block id="18201bf8e59cb8efcc8482827096b438" category="inline-image-macro">x_그림 5</block>
@@ -2029,8 +1988,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="37e7d13499f5b180195012d0c215d6c3" category="paragraph">미디어 스트리밍 워크로드에서 4K 영화는 종종 수만 개의 파일로 분할되며, 각 파일의 크기는 일반적으로 50MB에서 250MB 사이입니다. 각 파일은 프레임을 나타내며, 애플리케이션은 단일 요청으로 전체 프레임을 읽습니다. 버퍼링 없이 매끄럽고 끊김 없는 스트림을 유지하려면 이러한 프레임 읽기가 끊김 없이 완료되어야 합니다.</block>
   <block id="4f8fb65dbbaa534f2acb0656e54a84a7" category="paragraph">ONTAP는 <block ref="623a9f3da6a1fc87ef08e178fc0716aa" prefix="(" category="inline-code"></block>이러한 워크로드를 최적화하기 위한 볼륨 수준 옵션을 제공합니다. ONTAP 9.19.1부터 유사한 파일 유형(예: 미디어 렌더링 및 스트리밍)에서 예측 가능한 I/O 패턴을 가진 워크로드를 가속화하기 위해 적극적인 미리 읽기를 위한 새로운 <block ref="025821a17a0db93af43037c636ca5e00" prefix=" " category="inline-code"></block>모드가 AFX에 도입되었습니다.</block>
   <block id="5df886a6418fecfefb4ebea0783f8f6f" category="inline-link-macro">frametest</block>
-  <block id="115d07f5a35463eafb62431b64c8586d" category="paragraph">이러한 옵션을 활성화하면 <block ref="c5319e7fde85cb16e594df8068a7e621" category="inline-link-macro-rx"></block> 성능 벤치마크에서 30개 클라이언트(NFSv3 및 SMB3)와 34개 클라이언트(NFSv4.1)를 사용하여 초당 30프레임으로 30,000개의 4K 프레임을 읽을 수 있었으며, 프레임 손실은 단 한 건도 발생하지 않았습니다.</block>
-  <block id="502169986dbeafff7f0857fe6c160067" category="paragraph">파일 간 순차 읽기는 주로 미디어 워크로드를 위해 설계되었지만, AI 학습 및 추론과 같이 액세스 패턴과 파일 이름이 예측 가능한 다른 읽기 중심 워크로드에서도 이점을 얻을 수 있습니다.</block>
   <block id="8ff47880b7f2d2fd3106d402fd88af31" category="section-title">고려 사항 및 주의 사항</block>
   <block id="58121263bb6cef1c81b159c833d9a34c" category="list-text">공유 버퍼 캐시 - 적극적인 읽기 미리 읽기 기능은 노드의 다른 볼륨과 동일한 버퍼 캐시를 사용합니다. 이 기능을 활성화하면 해당 노드의 다른 볼륨에 대한 읽기 성능에 영향을 줄 수 있습니다.</block>
   <block id="b3fdb461c87590dab365ef87ec347d39" category="list-text">기본 스토리지 성능 – 파일 읽기 속도가 충분히 빠르지 않으면(예: HDD 기반 FAS 시스템) 클라이언트 읽기가 발생하기 전에 캐시된 데이터가 제거되어 미리 읽기의 이점이 상쇄될 수 있습니다.</block>
@@ -2039,13 +1996,10 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="bcbfbfefbf1dbfe35550114ce769a78d" category="paragraph">하지만 NFSv3에도 한계가 있습니다. 프로토콜의 무상태성은 성능 향상과 스토리지 장애 조치 시 중단 최소화에는 좋지만, 데이터 일관성 및 잠금 관리에는 적합하지 않습니다. NFS 서버는 잠금 상태를 추적하지 않기 때문에 장애 발생 시 NFS 서버가 잠금을 해제할 수도 있고 해제하지 않을 수도 있으며, NFS 클라이언트는 파일이 잠겨 있는지 여부를 알 수 없을 수 있습니다.</block>
   <block id="56ee6add8613574f546ec5cf54f1945a" category="paragraph">NFSv4.x는 20년 이상 존재해 왔지만, 몇 가지 이유로 아직 널리 채택되지 못했습니다.</block>
   <block id="32fa1447b1477712a8d5c882a6543db8" category="list-text">ID 관리의 복잡성: 많은 환경에서 NFSv4.x의 이름 문자열 및 Kerberos 보안 요구 사항을 제대로 활용하기 위한 네임 서비스 인프라가 구축되어 있지 않습니다.</block>
-  <block id="c416b7cab269d6d3acd2de6bc874da03" category="list-text">최신 NFS 클라이언트의 필요성: NFSv4가 처음 출시된 시점으로부터 시간이 흐른 지금과 같이 현대적인 NFS 환경에서는 이 문제가 덜 중요해졌습니다. 현재 사용되는 거의 모든 운영 체제에는 NFSv4를 완벽하게 지원하는 NFS 클라이언트가 포함되어 있지만, 필요한 NFSv4.x 패키지가 없는 레거시 시스템도 여전히 존재합니다. 실제로 일부 애플리케이션은 여전히 이전 버전의 NFS를 사용해야 합니다.</block>
   <block id="79b7d9f5b63afe6abe8baa687aa66b23" category="list-text">성능 문제: NFSv4.x와 같은 상태 저장 프로토콜의 성능은 지난 20년 동안 대부분 상태 비저장 NFSv3에 비해 뒤처져 왔습니다. 과거에는 성능 영향이 NFSv4.x의 장점을 상쇄하는 경우가 많았습니다.</block>
   <block id="f8704a30932d4a9d65ba5ad415fdfedd" category="section-title">AFX를 사용한 ONTAP 9.18.1의 NFSv4.x 개선 사항</block>
   <block id="33454fb8ab1802fbaad4416110a2b4ab" category="paragraph">ONTAP의 일부 아키텍처 변경으로 NFS의 전반적인 성능이 크게 향상되었으며, NFSv4.x의 성능 개선에도 상당한 진전이 있었습니다.</block>
   <block id="aa9bcd08b0d6a1705755a3e6b370af53" category="paragraph">다음은 이러한 변경 사항 중 일부를 간략하게 요약한 것입니다.</block>
-  <block id="b92857e59d0c3773c2d0c0ee71ca76f6" category="section-title">순차 읽기 향상: NFSv4.1이 NFSv3보다 30% 우수</block>
-  <block id="947fe9b6a28b1c320669d4e65607cc5a" category="paragraph">ONTAP 9.18.1은 NFSv4.1을 사용한 다중 경로 IO 지원을 도입했습니다. MPIO는 WAFL 파일 시스템에서 읽기 작업을 처리하는 대신, 읽기 작업을 네트워크 도메인으로 이동시켜 다중 경로 안전 방식으로 처리합니다. 이 접근 방식은 컨텍스트 스위치를 줄여 순차 읽기 트래픽에서 전반적인 병렬성을 향상시키고, WAFL을 우회하여 버퍼 관리의 오버헤드를 줄입니다.</block>
   <block id="666741158d41d72d211858d032f9fb00" category="section-title">FlexGroup 볼륨의 임의 읽기 향상: NFSv4.1이 NFSv3의 7% 이내</block>
   <block id="b90f2db135fa838737803a40e0485e29" category="paragraph">FlexGroup 볼륨은 여러 개의 하위 구성 볼륨을 하나의 통합 네임스페이스로 제공하는 볼륨입니다. AFX에서 FlexGroup 볼륨은 기본적으로 고급 용량 균형 조정(Advanced Capacity Balancing)이 활성화되어 있어 10GB보다 큰 파일은 여러 구성 볼륨에 멀티파트 파일로 분산하여 기록됩니다. 이러한 파일 파트가 원격 위치에 저장되기 때문에, 기존 NFSv4.x 환경에서는 임의 읽기 성능이 다소 떨어지는 문제가 있었습니다(NFSv3보다 약 18% 낮음). ONTAP 9.18.1 버전에서는 이러한 문제를 해결하기 위해 NFSv4.x 환경에서 멀티파트 읽기에 대한 캐시된 IO 지원을 도입했습니다. 참고: 이 변경 사항은 FlexVol 볼륨에는 적용되지 않습니다.</block>
   <block id="8a9e9b5baa845bf9313eec9638bd0aac" category="section-title">순차 쓰기: 이전 릴리스 대비 +10% 향상</block>
@@ -2063,7 +2017,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="05437f19c5de6633ca8141580d39017e" category="paragraph">NetApp AFX의 CLI는 통합 ONTAP의 CLI가 제공하는 것과 거의 동일합니다. 대부분의 명령은 클러스터 수준에서 실행되지만 노드 수준 명령도 실행할 수 있습니다. 최상위 명령 디렉터리와 하위 명령, 그리고 명령의 탭 자동 완성 기능도 그대로 제공됩니다. 또한 모든 CLI 바로 가기도 동일하게 작동합니다(예: <block ref="ec92dbc26cd120dad4e0cd275bb88a04" prefix=" " category="inline-code"></block>를 사용한 콘텐츠 필터링).</block>
   <block id="193e26b12796469aed7d47e0aa0d503e" category="inline-link-macro">NetApp AI Data Engine(AIDE)</block>
   <block id="360aca875ca1d58ffafda7b5769a8691" category="paragraph">또한 NetApp AFX에 새로운 기능과 성능이 추가됨에 따라 새로운 명령어도 사용할 수 있게 됩니다. 예를 들어, 새로운 <block ref="05a2f95fa807d23213f8d8ee23985815" category="inline-link-macro-rx"></block> 추가 기능은 백엔드 클러스터 네트워크를 통해 NetApp AFX 클러스터와 직접 상호 작용합니다. 따라서 <block ref="5bc109280e5e43f1dff47cc509d93c25" prefix=" " category="inline-code"></block> 및 <block ref="d38635dc6a45447e1425453f8461347e" prefix=" " category="inline-code"></block> 명령어 디렉터리가 NetApp AFX CLI에 추가됩니다.</block>
-  <block id="640ce02de4e6cf89be34aab0e74054ef" category="paragraph">다음은 NetApp AFX 클러스터에서 관리자 권한으로 사용할 수 있는 최상위 명령 디렉터리를 보여줍니다. 새로 추가된 명령은 굵게 표시되어 있습니다.</block>
   <block id="83a0f8ffe53bc9724b85d6e4af630922" category="section-title">관리 – GUI</block>
   <block id="1a0e25453455babbd4d41a3b30ac2ddb" category="paragraph">System Manager는 여전히 리소스 관리를 위해 NetApp AFX 클러스터와 상호 작용하는 GUI 인터페이스이며, 처음 로그인할 때 통합 ONTAP 시스템에 로그인하지 않았다는 것을 한눈에 알아차리기 어려울 것입니다.</block>
   <block id="c5e50d69030755936a2deb5c0d3af70f" category="paragraph">위에서 보시는 바와 같이, 통합 ONTAP과 NetApp AFX의 System Manager에는 뚜렷한 차이점이 많지 않습니다. 하지만 몇 가지 알아챌 만한 단서가 있습니다.</block>
@@ -2073,12 +2026,9 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="c257f5c852c12409e63afb17104f69c5" category="section-title">REST API</block>
   <block id="eec095a139240fdc4a611b02d6b51355" category="section-title">오프박스 ONTAP 관리 툴</block>
   <block id="0609e938cd55d444777f12f11ea2a621" category="paragraph">NetApp AFX는 다음과 같은 외부 ONTAP 관리 도구를 일부 지원합니다.</block>
-  <block id="03b0980fed141ff65a4ee480b9f3b94c" category="list-text">NetApp System Manager</block>
   <block id="3c031b939f6ec312ee601d021e7a6644" category="list-text">NetApp Console</block>
-  <block id="fc15be35c28b3ca0d92a6137fb0f819c" category="list-text">Grafana Harvest(25.11.0 이상)</block>
   <block id="b270ffced045220cb079b15f8db1c035" category="list-text">NetApp Trident(25.10 이상)</block>
   <block id="da30fe2c6d6cee8e3680587439f53827" category="paragraph">NetApp AFX는 현재 다음을 지원하지 않습니다.</block>
-  <block id="260f55f0e71cde4b422f5557677755e3" category="list-text">NetApp ActiveIQ Unified Manager</block>
   <block id="9679857c7a55fc497408ea23fb12ff5b" category="paragraph">NetApp AFX의 네트워킹 스택은 통합 ONTAP와 동일합니다.</block>
   <block id="fbfa71f06a73de2d0a630552287b4c12" category="list-text">데이터 LIF는 여전히 내부 및 외부 서비스에 네트워크 주소를 제공하는 데 사용됩니다.</block>
   <block id="2b0f3303c174dd40574aba8fb32ef224" category="list-text">각 노드에는 고유한 물리적 포트 및 가상 포트 세트가 있습니다.</block>
@@ -2091,7 +2041,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="9b9a79176e66304af399df0747b11958" category="paragraph">주요 네트워크 차이점은 다음과 같습니다.</block>
   <block id="3642ca6533d5185a15902437ef4ed2cb" category="list-text">이제 스위치의 새로운 HA VLAN 구성을 통해 백엔드 클러스터 네트워크 전체의 HA 쌍 간에 NVRAM이 미러링됩니다.</block>
   <block id="5af24813aa4e491fa55cdff2a9e543b1" category="list-text">AI Data Engine에 대해 새 DCN 네트워크가 기본적으로 추가됩니다. 이러한 IP 주소는 자동으로 생성되며 필요에 따라 변경할 수 있습니다.</block>
-  <block id="2d6547f7462502cd7177c73060bb9b5b" category="paragraph">NetApp AFX는 ONTAP를 실행하므로 ONTAP와 동일한 보안을 사용합니다. 모든 암호화 모듈이 동일하므로 인증 프로세스가 완료되면 보안 인증도 동일합니다. NetApp AFX는 통합 ONTAP와 동일한 보안 암호를 지원합니다.</block>
   <block id="608beef06dee65257d7f56d427db34e9" category="paragraph">또한 NetApp AFX는 다음을 포함하되 이에 국한되지 않는 통합 ONTAP에서 제공하는 많은 보안 기능을 지원합니다.</block>
   <block id="8c2e08b809343efaa9a2f9657abba668" category="list-text">안전한 다중 테넌시</block>
   <block id="1c6532607e840786cc7ea4c802692dea" category="list-text">저장 데이터 암호화(볼륨 암호화) 및 전송 데이터 암호화(TLS 1.3)</block>
@@ -2104,7 +2053,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="81b6f23eeb09459b1b476aee5f8f72ee" category="section-title">스냅샷 및 데이터 보호</block>
   <block id="b15cf320632a63bcd52340d2e192c30a" category="inline-link-macro">규칙 및 구성</block>
   <block id="54ad3870c5ce5b39f891a2a9614a3a88" category="paragraph">NetApp AFX는 통합 ONTAP와 동일한 스냅샷 및 복제 기술을 활용하며, 이러한 기능의 작동 방식에 큰 변화는 없습니다. 실제로 AFX는 기존에 익숙한 <block ref="da7716a18045fb53ba7fce5776a770cf" category="inline-link-macro-rx"></block>를 사용하여 통합 ONTAP 시스템과의 복제를 수행할 수 있습니다.</block>
-  <block id="b134f0424fcce3d2eabfe8dd3e63b5fc" category="paragraph">AFX에서 복제와 관련하여 유일한 예외는 FlexGroup 볼륨을 통합 ONTAP 시스템으로 복제하는 경우입니다. 이 경우 대상 통합 ONTAP 시스템은 고급 용량 균형 조정(Advanced Capacity Balancing)을 지원하기 위해 ONTAP 9.16.1 이상 버전을 실행해야 합니다.</block>
   <block id="6cf72c001b2e1894f097105e8bb48949" category="section-title">무중단 운영</block>
   <block id="acb4f3e2d117a10e97ef79d49dd2f569" category="paragraph">ONTAP는 볼륨 이동, 업그레이드, 클러스터 유지 관리, 스토리지 페일오버 등과 같은 무중단 운영을 제공합니다. NetApp AFX는 일부 조정을 통해 동일한 무중단 운영을 제공합니다.</block>
   <block id="204c2218d61638a3fc6e49de67e5bec3" category="list-text">볼륨 이동은 여전히 중단 없이 진행되지만 더 이상 복사가 필요하지 않습니다.</block>
@@ -2139,15 +2087,11 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="e1b3ec490386a2a23989a65207e5048f" category="paragraph">NetApp AFX는 클러스터 데이터베이스 복제, 원격 데이터 작업, 스토리지 작업 및 NVRAM 미러링과 같은 클러스터 내 통신을 위해 여전히 백엔드 클러스터 스위치를 사용합니다. 기능적으로 통합 ONTAP과 NetApp AFX 클러스터 스위치 간의 유일한 차이점은 다음과 같습니다.</block>
   <block id="528db8ffc1fb0bd9ecd0079bb25364a1" category="list-text">400GbE 지원</block>
   <block id="09206f9f9ba2a029fde379433effada2" category="list-text">새 HA VLAN</block>
-  <block id="7a73866a5780660712c2f567d50a3d4e" category="inline-link-macro">Cisco 스위치 데이터 시트</block>
-  <block id="dccb27e8b03cb56df2a6877ed19a9fd8" category="list-text">자세한 내용은 <block ref="90cb3a4603072e0b41362ef1057cf320" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
   <block id="73ed82219e935d8e1007e1c3f266cba7" category="paragraph"><block ref="73ed82219e935d8e1007e1c3f266cba7" category="inline-image-macro-rx" type="image"></block></block>
   <block id="ebc44233941122337b29386177d91130" category="section-title">클러스터 스위치 연결</block>
   <block id="57b5f0954762dfdb314fe646634d976a" category="paragraph"><block ref="57b5f0954762dfdb314fe646634d976a" category="inline-image-macro-rx" type="image"></block></block>
   <block id="8c5ddc935447794865d4cbffec8a3d20" category="section-title">디스크 유형 및 크기</block>
   <block id="97f14179dd02ff11f07602385544cf86" category="paragraph">NetApp AFX는 현재 다음과 같은 크기의 NVMe 연결 SSD만 지원합니다.</block>
-  <block id="ce5fba88cb69cd2186756f8faf58b8d9" category="list-text">30.1 TB</block>
-  <block id="e86d671ba5d15a1c611be884ea7cf55a" category="list-text">60.6 TB</block>
   <block id="1d19d1aa0e80c186229626ee1f0041e4" category="section-title">TLC와 QLC</block>
   <block id="3490c43d24f428db31d4011fa273ef4a" category="paragraph">NetApp AFX에 사용되는 모든 드라이브는 성능 등급이 지정된 드라이브이며, QLC와 TLC는 읽기 트래픽에서 거의 동일한 성능을 제공합니다. QLC는 쓰기 성능이 TLC에 비해 약간 떨어지며, 쓰기 작업이 많은 워크로드에서는 마모 평준화 현상이 약간 더 많이 발생할 수 있습니다.</block>
   <block id="e9c6d4b89f2fd8f80f0238667ae15952" category="paragraph">사용할 드라이브 유형을 선택할 때는 스토리지가 호스팅할 워크로드와 관련된 성능/용량 밀도 트레이드오프를 고려해야 합니다.</block>
@@ -2169,7 +2113,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="b1e3bf6af04167acb01354e14eeebecc" category="list-text">2PB (9.17.1)</block>
   <block id="704a0d93f7b6ca8da6cbce9ed5971f0e" category="list-text">3PB (9.18.1RC1)</block>
   <block id="bd73788e2d7ae873811b5f0a7396e233" category="list-text">16PB(9.18.1GA 릴리스)</block>
-  <block id="f97ef3dbbb7841f0aa42a42747c2a0ee" category="list-text">20PB (9.19.1RC0)</block>
   <block id="b7766a901d78384091033386c4093325" category="cell">지원되는 쉘프 수</block>
   <block id="91706301a0c706cc2b6ed119849431ab" category="list-text">HA 쌍당 8개</block>
   <block id="2b74c007e56a8be14949b63b9c86ef6d" category="list-text">클러스터당 192개</block>
@@ -2236,7 +2179,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="bea94c3d6f81b478a1163e1edf396847" category="paragraph">*NetApp AFX 노드를 추가할수록 성능이 선형적으로 향상됩니다.*</block>
   <block id="bfa3bd307e9b2e759884cd03fb2e76a0" category="paragraph">*통합 ONTAP RAID 그룹*</block>
   <block id="ef8d58e97d6fa8ff9c37bb8e667c3480" category="paragraph">*NetApp AFX Storage Availability Zone RAID 그룹*</block>
-  <block id="5f009470c525619904fd84251f905a7e" category="paragraph">*대략적인 원시 용량 비교, 드라이브 84개 기준 – Unified ONTAP 및 NetApp AFX*</block>
   <block id="d8ed1a209c750a3dc71890cc94412b31" category="paragraph">*NetApp AFX에서의 디스크 재구축*</block>
   <block id="dc1b0acbe90560cc5a5e94e6e90708ba" category="paragraph">*통합 ONTAP 중복 제거 도메인*</block>
   <block id="7b5e9f2c0d06f5a691b8531801c6399b" category="paragraph">*NetApp AFX – 글로벌 중복제거 도메인(ONTAP 9.19.1)*</block>
@@ -2275,13 +2217,11 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="ea629c640de47abfbd9731f1383d108a" category="doc">최대값 및 제한값</block>
   <block id="0fc87a3629114127c8f973f35e3c57ba" category="paragraph">*NetApp AFX 최대값 및 최소값*</block>
   <block id="cb981099a03b9edaa33f39b7fc686d56" category="doc">관리 툴</block>
-  <block id="02a6e2c6554c926b5858f18226afa7f4" category="paragraph">NetApp AFX CLI의 유일한 실질적인 차이점은 추가된 기능과 제거된 기능(이 문서의 "" 섹션 참조)에 있습니다. 애그리게이트 또는 MetroCluster와 같은 기능이 제거된 경우 해당 CLI 명령은 더 이상 사용할 수 없습니다.</block>
   <block id="971d55389f6a3f4ab4d365e1d96ca63d" category="paragraph">*통합 ONTAP 및 NetApp AFX System Manager 랜딩 페이지 비교*</block>
   <block id="95ed053dd135138a161dff0eedd7f2e9" category="inline-image-macro">통합 ONTAP 및 NetApp AFX System Manager 대시보드를 나란히 비교한 화면</block>
   <block id="d17de84b38ca0b20e5c39d1a9bd09f5e" category="paragraph"><block ref="d17de84b38ca0b20e5c39d1a9bd09f5e" category="inline-image-macro-rx" type="image"></block></block>
   <block id="2923836ccc48a68f98aac876914059e2" category="paragraph">*System Manager에서 NetApp AFX가 다른 점*</block>
   <block id="f5e64500886f685b50bab074f7baaf8b" category="paragraph">*NetApp AFX 케이블 연결 보기*</block>
-  <block id="0ba14e1ce49ecde8fd2a51e3f76b6ee2" category="paragraph">NetApp AFX는 ONTAP REST API 호출의 대부분을 유지하기 위해 상당한 노력을 기울이고 있습니다. 따라서 REST API를 기반으로 자동화 도구를 개발한 경우 대부분의 경우 해당 도구를 계속 사용할 수 있습니다. 주요 예외 사항으로는 애그리게이트, Metrocluster, SAN 및 일부 성능 카운터가 있습니다. 전체 REST API 문서는 NetApp AFX 클러스터의 System Manager에서 \https://clus_mgmt_ip/docs/api 경로로 이동하여 확인할 수 있습니다.</block>
   <block id="10f8b4caccad4d5001f788be83e36b4a" category="summary">NetApp AFX는 성능과 확장성을 염두에 두고 설계되었으며, 특히 높은 읽기 및 쓰기 처리량이 필요한 워크로드에 적합합니다.</block>
   <block id="1966077bb0e25c1b863a791297107edf" category="paragraph">*노드당 성능 예상치*</block>
   <block id="b1091795c1256c094d3449a2a2bc6deb" category="paragraph">*셸프당 성능 예상치*</block>
@@ -2290,7 +2230,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="6cec5952bf91a714077b6f34dacd5625" category="paragraph">*NetApp AFX – 성능 밀도*</block>
   <block id="06a44d635901bf6e69a30a79c4e7bb44" category="paragraph">*NetApp AFX – ElBencho 읽기 성능, 4개 노드*</block>
   <block id="f18215a47c5b8072c7a2d4131df7f36f" category="paragraph">*NetApp AFX – ElBencho 쓰기 성능, 4개 노드*</block>
-  <block id="3da8d892cb740d942db01a6a4a029ff6" category="paragraph">cross_file_sequential_read는 파일 이름을 기반으로 다음에 읽을 파일을 예측하고 클라이언트가 읽기 호출을 하기 전에 해당 파일들을 미리 읽어옵니다. 이 예측 로직은 디렉터리 내의 모든 파일이 단조롭게 증가하는 숫자 접미사(예: file1, file2, file3)를 사용하는 명명 패턴을 따른다고 가정합니다. 디렉터리 내의 모든 파일은 십진수 또는 16진수 번호를 사용하여 이 패턴을 따라야 합니다. 파일 이름은 최대 255자까지 가능합니다. 이 로직은 파일 확장자에 관계없이 현재 파일 이름만을 기반으로 현재 디렉터리에서 다음에 읽을 파일 이름 세트를 생성합니다. 이전에 10진수 번호로 생성된 파일 이름이 디렉터리에 존재하지 않으면 16진수 번호로 다시 생성됩니다. 생성된 파일 이름 중 어느 것도 존재하지 않으면 해당 세트에 대한 프리페칭은 수행되지 않습니다. 프리페칭은 다음 클라이언트 읽기 호출이 발생하면 재개됩니다.</block>
   <block id="7e002cd3fdcd74acba71f4c4d4181c74" category="paragraph">NFS 버전 3은 1995년 공식 출시 이후 수십 년 동안 NFS 애플리케이션의 표준으로 자리 잡았습니다. 뛰어난 성능과 안정성 덕분에 최신 NFS 버전으로의 전환이 어려운 이유도 충분합니다.</block>
   <block id="b48c2f2835fd8152519d5dc2ad046353" category="list-text">"고장 나지 않았으면 고치지 마라"는 사고방식: 기업 IT 조직은 새로운 기술, 심지어 20년 이상 된 기술조차 도입하는 데 있어 매우 보수적인 것으로 악명이 높습니다. 현재 NFS 버전이 잘 작동하고 있다면 왜 바꿔야 할까요?</block>
   <block id="1eef8946d0cbeaecb21b2a938827040e" category="paragraph">성능이 다소 향상된 부분 중 하나는 순차 I/O(즉, 예측 가능하고 순차적으로 발행되는 I/O)였습니다. fio를 사용한 표준 성능 테스트에서 ONTAP 9.18.1을 실행하는 AFX는 순차 읽기 성능을 거의 30%, 순차 쓰기 성능을 10% 향상시켰습니다.</block>
@@ -2757,7 +2696,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="e70706dbefce23e201e90ad541e55ec0" category="cell">64개 포트에 장착 가능 (ISL 후 62개 포트 사용 가능)</block>
   <block id="efe7a5dcfac4e1f4c2b9191de735fbc6" category="cell">Cisco Nexus 9364D-GX2A (2U, 64 x 400GbE)</block>
   <block id="1f12392c4497f9ac149fdbca42e0946e" category="cell">64개 이상의 포트</block>
-  <block id="65a6ed729e513b4f5eaca8a428c7f976" category="cell">Cisco Nexus 9808 또는 <block ref="9c839fcdfb8699a63c787254d7b1ae03" category="inline-link-macro-rx"></block>에 명시된 대로</block>
   <block id="2b18ac515c39f0ab341cce83909f328d" category="section-title">32노드 클러스터</block>
   <block id="35ff71f05c8983f61171e984d415a7ed" category="paragraph">현재 최대 노드 수인 32개 노드 클러스터(참조 <block ref="8057bcb5fa3400871df7c7ff4e1295c3" category="inline-link-macro-rx"></block>)는 AFX 1K에서는 스위치당 32 × 400GbE 포트를, AFX 2K에서는 스위치당 96 × 400GbE 포트(32 × 3)를 쉘프를 제외하고 사용합니다.</block>
   <block id="4c047bf01cf13b78e6f56a60670958f1" category="cell">AFX 1K (32개 노드)</block>
@@ -2779,14 +2717,12 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="fbae992ee12090fcc55ea2e8f900e1a3" category="cell">16개 노드 + 4~6개 선반</block>
   <block id="08cfb6e76db9f00c891e4c8c99638d27" category="inline-link-macro">AFX 케이블링 설명서</block>
   <block id="c6f00dd82fb88c73cc1affee15f11b29" category="paragraph">지원되는 최신 스위치 모델 및 제한 사항은 <block ref="9c839fcdfb8699a63c787254d7b1ae03" category="inline-link-macro-rx"></block> 및 <block ref="3844b91710934dea50da7fd25206c584" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
-  <block id="4f3d3e12873b90a45449c984a4499e18" category="paragraph">NetApp AFX는 TLC와 QLC 플래시 메모리 유형을 모두 활용할 수 있습니다. 15.3TB 드라이브는 TLC 모델이며, 30.1TB 이상의 드라이브는 QLC 모델입니다. 미디어 유형에 관계없이 NVIDIA SuperPod 인증 성능 표준을 충족할 수 있습니다.</block>
   <block id="90f92537bd0c62a6de58c704e5a16424" category="cell"><block ref="90f92537bd0c62a6de58c704e5a16424" category="inline-link-macro-rx"></block></block>
   <block id="2364ed8d509e73107b12fdf99a8b6aab" category="inline-link-macro">다음: 최대값 및 제한값</block>
   <block id="cb5f2c20c44d606279f07605e23d11c8" category="cell"><block ref="cb5f2c20c44d606279f07605e23d11c8" category="inline-link-macro-rx"></block></block>
   <block id="640b166a939b1c27c7920eac1d149606" category="inline-link-macro">다음: 새로운 소식</block>
   <block id="b67e20cba68163a77b85e37ab2daca79" category="cell"><block ref="b67e20cba68163a77b85e37ab2daca79" category="inline-link-macro-rx"></block></block>
   <block id="ef91aa9567a75d03c6868af1847f4cf4" category="list-text">해당 없음 (물리적 애그리게이트 없음)</block>
-  <block id="7bf8eae16212993845da05163b4a3fbf" category="list-text">32 (9.19.1GA)</block>
   <block id="534994cf1c4bf0fba7ccadd5e842d86a" category="list-text">32PB (9.19.1GA)</block>
   <block id="269c9c0d3e705486f10e28e428b6080f" category="list-text">클러스터당 27개(9.19.1GA)(HA 쌍 제한 없음)</block>
   <block id="bb556e89cd0b582b6e7abaaa250b8961" category="list-text">클러스터당 648개(9.19.1GA)</block>
@@ -2828,7 +2764,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="6c183afb93887f22f1842b4585a81ebc" category="cell">[도메인 이름]*</block>
   <block id="a116cf49a8ff6aa090241b64884e6942" category="cell">v4.1-pnfs</block>
   <block id="50105299a2f7c1ad846c43bc3bced9c6" category="cell">v4.1-트렁킹</block>
-  <block id="a0c2c60367f265eacb646fc2041a4fe5" category="cell">tcp-max-transfer-size</block>
   <block id="4a1d32eb84d870d67d7c850ddfb7beb8" category="cell">262144</block>
   <block id="eee0c632459952d672023b9db092728a" category="cell">v3-64bit-identifiers</block>
   <block id="56302496859aa52d9f73380e79a26f7a" category="cell">v4-64bit-identifiers</block>
@@ -2847,7 +2782,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="8ff2ecac95178be729a4e7fe9f064c39" category="inline-link-macro">ONTAP/NAS/configure-nfs-server.sh</block>
   <block id="f4a4770ca66fce1941049c5854a84c20" category="paragraph">다음 CLI 명령은 내부 성능 벤치마크 실행에 사용되는 NFS 서버 구성을 적용합니다. SSH를 통해 클러스터에 연결하고 이 구성을 적용하는 스크립트는 <block ref="7c43567e166a23ca339d9fd4339ccf5c" category="inline-link-macro-rx"></block>에서 확인할 수 있습니다.</block>
   <block id="4c4156e9025146d3d82a3c20f83ac0b1" category="inline-link-macro">ONTAP NFS over RDMA 문서</block>
-  <block id="72d0a2907910de9336f247555ac20520" category="admonition">RDMA는 대부분의 워크로드에서 지연 시간을 줄이고 처리량을 약 10~30% 향상시킵니다. RDMA를 통한 NFS에 대한 자세한 내용은 <block ref="50b4b0365a5cdeb0b8e0ea0dcc899ed5" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
   <block id="305160d35c5eb375133b99844c5c9c60" category="section-title">볼륨 구성</block>
   <block id="abded65ae84d33076e0d3bf6d99d9db6" category="paragraph">다음 섹션에서는 볼륨 생성 및 구성 고려 사항을 다루고 초기 생성 시 사용해야 하는 옵션을 보여줍니다. AFX에서 FlexGroup 볼륨이 작동하는 방식에 대한 자세한 내용은 <block ref="0e113d6569e7ae4c8fb5353fd9b2254b" category="inline-link-macro-rx"></block>, <block ref="ef53c970d92e82c57ca14cdc790a3fce" category="inline-link-macro-rx"></block> 및 <block ref="aa86589b7ac63727c91bf2f5e5311f75" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
   <block id="51ac4bf63a0c6a9cefa7ba69b4154ef1" category="cell">설정</block>
@@ -2866,7 +2800,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="834388998a2abd3e49af34aaefc25a9f" category="list-text">Snapdir 액세스 false</block>
   <block id="bf639544d424861bec8b5a411b7f2b8c" category="section-title">특별 고려 사항 -- FlexGroup 볼륨</block>
   <block id="1e5201d5f7c70ae195e075e145d178e0" category="paragraph">워크로드가 단일 폴더에 많은 대용량 파일(&gt;1GB)을 생성하는 경우 볼륨의 워크플로를 데이터로 수정하십시오.</block>
-  <block id="9cbbfd3974d6bbe6ee952f095cb41573" category="paragraph">워크로드가 FlexGroup 볼륨에 호스팅된 VMware 데이터스토어인 경우, <block ref="7617fb157efcfcd230d531be7d153280" prefix=" " category="inline-code"></block>(세분화된 데이터 분산) 옵션을 비활성화하십시오. GDD는 AFX의 가상화를 위한 NFS 복사 오프로드와 함께 지원되지 않습니다. <block ref="1825109c6e1c67edd90c86967a6829bb" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
   <block id="91ae20d4b622fdb80be8b49624bfa0af" category="section-title">스냅샷이 비활성화된 이유</block>
   <block id="f43c920585c66b5223d91100cd6e67a9" category="paragraph">일반적으로 ONTAP의 스냅샷은 전체 시스템 성능에 영향을 주지 않습니다. AFX에서 스냅샷 및 복제가 작동하는 방식에 대해서는 <block ref="04b3a1d46e853e0e0c761ef86804f847" category="inline-link-macro-rx"></block>을 참조하십시오. 그러나 벤치마크 시에는 다음 두 가지 이유로 스냅샷을 비활성화합니다.</block>
   <block id="b970e465b23a0492ca92f811a974fc66" category="list-text">환경에 대한 세부적인 제어 - 원하는 시점에 스냅샷을 생성하여 스냅샷 생성 시나리오를 더 효과적으로 제어하고 그 영향을 더 쉽게 측정할 수 있습니다.</block>
@@ -2963,7 +2896,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="0afd336df6e2f35fa9136b405a81257e" category="admonition">아래 <block ref="b5e0ef07acc1f0284ac7885ebafed6e2" category="inline-link-macro-rx"></block> 섹션에 나와 있는 것처럼 여러 클라이언트가 여러 파일을 읽고 쓰는 환경에서 최대 성능을 달성했습니다.</block>
   <block id="913b914fe6c0068aa828d6146b79c0a5" category="paragraph">예를 들어, 통합 ONTAP 클러스터에서 각 노드는 자체 전용 디스크 세트를 갖습니다. 결과적으로 성능은 해당 노드가 소유한 디스크에만 집중됩니다. 하나의 노드만 하나의 디스크 세트에 접근할 수 있으므로 성능은 해당 노드가 직접 접근할 수 있는 디스크로 제한됩니다.</block>
   <block id="82f771d84cb467c143d321be8dbc7f21" category="paragraph">NetApp AFX는 사용 가능한 모든 디스크를 SAZ(Storage Availability Zone)라는 단일 용량 풀로 통합합니다. 결과적으로 모든 노드는 사용 가능한 모든 디스크를 읽기 및 쓰기 작업에 활용할 수 있습니다. 디스크와 노드가 분리되어 있으므로 통합 ONTAP 아키텍처에 비해 동일하거나 더 나은 처리량 성능을 얻기 위해 필요한 디스크 쉘프 수가 더 적습니다. NetApp AFX의 분산형 아키텍처는 디스크 쉘프의 성능 잠재력을 극대화합니다.</block>
-  <block id="7f810f955c236680f67b2a1021577415" category="paragraph">ONTAP 9.19.1 기준으로 노드:쉘프 포화 비율은 최소 4:1이며, 8:3도 가능합니다.</block>
   <block id="eb50d5ff1b733e0ea8ecd75f8f287469" category="list-text">쉘프 2개</block>
   <block id="55e02fe01c041de2df692e61c98d3d4c" category="list-text">ONTAP 9.19.1GA</block>
   <block id="633e06a968c3d6bf3e6bcdb2e4e5e0d8" category="admonition"><block ref="3c132a78f1e5f9f536e14cc5956fa8f1" category="inline-link-macro-rx"></block> 섹션에서 이러한 결과를 재현하는 방법에 대한 지침을 확인하십시오.</block>
@@ -2981,8 +2913,6 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="3cf6740992b2105d85fd83c427cf30e4" category="list-text"><block ref="3cf6740992b2105d85fd83c427cf30e4" category="inline-link-macro-rx"></block></block>
   <block id="d6dc68843165a684e987738e53b08c30" category="cell"><block ref="d6dc68843165a684e987738e53b08c30" category="inline-link-macro-rx"></block></block>
   <block id="d24862edb68c4a3a6f1a12cc75785b18" category="inline-link-macro">ONTAP 9.19.1 AFX 릴리스 노트</block>
-  <block id="fc76d3c0e9382c04e62e5d88900c3a49" category="paragraph">이 섹션에서는 NetApp AFX의 최신 업데이트 정보를 제공하며, 새로운 릴리스가 나올 때마다 업데이트될 예정입니다. 새로운 정보를 확인하려면 정기적으로 이 페이지를 방문해 주세요. 또한 <block ref="ee1f402c892dac49546e6fbc1d5fbce2" category="inline-link-macro-rx"></block>도 확인해 보십시오.</block>
-  <block id="9aa1f45719bf858ed30c6b1c92007d1d" category="paragraph">ONTAP 9.19.1GA (2026년 8월 기준)</block>
   <block id="c49dda61c923792fa4c954cb9d9ae5e2" category="inline-link-macro">AFX SVM 관리</block>
   <block id="6cf1aa323e659d9411cbcb428fda6a9e" category="list-text"><block ref="a826e33851b9cd0c3eb6a6e5c38e66aa" category="inline-link-macro-rx"></block> (참조: <block ref="6817b90667db38df65a7c04862346459" category="inline-link-macro-rx"></block>)</block>
   <block id="0d99023b8d28443eecf4e91f63c871e2" category="list-text"><block ref="0d99023b8d28443eecf4e91f63c871e2" category="inline-link-macro-rx"></block></block>
@@ -3843,5 +3773,235 @@ ONTAP는 인라인 압축, 무중단 하드웨어 업그레이드, 외부 스토
   <block id="9a00e15ca5553b10b87330540e61f76f" category="sidebar">모니터링, EMS 및 개선 사항</block>
   <block id="c2ffe02d76c4f089648f1647b43e4ee5" category="sidebar">모범 사례</block>
   <block id="047ac8d5a4555f864c4a724edbef5e44" category="cell">약 16GB/s (+60% 증가)</block>
-  <block id="d20323b4b266c4cb39fa13a0be177ac0" category="paragraph">저희 성능 엔지니어링 팀은 표준 AI, EDA 및 소프트웨어 빌드 벤치마크의 성능을 비교한 결과 이전 ONTAP 릴리스 대비 상당한 성능 향상을 발견했습니다.</block>
+  <block id="455f025b048c4fa9f14b0f5a8ee580de" category="paragraph">물리적 애그리게이트는 용량 관리 어려움을 야기할 수 있습니다. 스토리지 관리자는 클러스터 노드 간 용량 균형을 유지하기 위해 볼륨을 수동으로 재배치해야 하는 경우가 있기 때문입니다. 이러한 어려움은 스케일아웃 볼륨 아키텍처(FlexGroup 볼륨 등)를 활용할 때 더욱 커질 수 있습니다. 또한 애그리게이트는 크기, 디스크 개수, 디스크 유형 등이 다양할 수 있으며, 이로 인해 노드 간 이동 시 성능 차이가 발생할 수 있습니다.</block>
+  <block id="7ddee62d79008f68f60df409f93ebb94" category="paragraph">NetApp AFX는 클러스터에 대해 더 큰 규모를 지원합니다. 9.19.1부터 AFX 클러스터는 단일 클러스터에서 32개 노드에 도달할 수 있습니다. ONTAP 9.19.1GA에서 32노드 클러스터는 제한된 기능 세트를 지원합니다. ONTAP 9.19.1P5부터 32노드 클러스터는 대부분의 ONTAP 9.19.1 기능을 지원합니다(<block ref="0a592d0613bf39cace8b68748a97710c" category="inline-xref-macro-rx"></block> 참조). 또한 모든 노드가 모든 디스크를 보고 액세스할 수 있으므로 해당 드라이브의 성능과 용량(ONTAP 9.19.1 기준 최대 32PB)을 모두 공유할 수 있어 유휴 리소스가 발생하지 않습니다. 볼륨 이동에는 복사가 필요하지 않으므로 ONTAP은 새로 추가된 노드로 볼륨을 자동으로 이동하여 노드 활용도를 균등하게 분산할 수 있으며, 용량은 Storage Availability Zone을 통해 균등하게 분산됩니다.</block>
+  <block id="a04196c285595ef3cff494395fd6ca5c" category="paragraph">[[32-node-feature-exceptions]] === 32-노드 기능 예외</block>
+  <block id="1bd28cde6797623b15e88716cb109ee0" category="paragraph">ONTAP 9.19.1P5를 실행하는 8개 노드 초과 최대 32개 노드의 AFX 클러스터에는 다음과 같은 예외 사항이 적용됩니다:</block>
+  <block id="132f80e34a88dff1a65630a077c4656b" category="list-text">SnapMirror Synchronous는 최대 24개 노드로 구성된 클러스터에서 지원됩니다.</block>
+  <block id="3650bcc83df9b4963ff99ab6732087e7" category="list-text">SVM 데이터 이동성(SVM 마이그레이션)은 지원되지 않습니다.</block>
+  <block id="2beb7c22a5148d879252d9315cb0d7d1" category="list-text">ONTAP 9.19.1P5에서는 일관성 그룹, SnapLock, SnapMirror Cloud 및 Data Infrastructure Insights가 32개 노드에서 검증되지 않습니다.</block>
+  <block id="0479bbf98a8b856138ce0347195bbc60" category="paragraph">SnapMirror active sync는 모든 릴리스에서 4노드 AFX 클러스터에서만 지원됩니다. <block ref="aea6aabdefeda8105b1398fa70bfbf04" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="13d57f6e7f25af78d5b4d0bbc08a788c" category="paragraph">ONTAP 9.19.1RC0이 설치된 32노드 AFX 1K 클러스터는 9.19.1P5로 업그레이드하기 전에 9.19.1GA로 업그레이드해야 합니다. 32노드 클러스터를 ONTAP 9.20.1RC 릴리스로 업그레이드하는 것은 지원되지 않으므로, 승인된 9.20.1 릴리스를 기다리십시오.</block>
+  <block id="03d92d4f514f61d82712a934fb259bbb" category="summary">FabricPool 계층화가 NetApp AFX에서 어떻게 작동하는지, 어떤 릴리스에서 이를 지원하는지, 그리고 통합 ONTAP과 다른 요구 사항 및 제한 사항에 대해 알아보십시오.</block>
+  <block id="47f64097ec44c9f18f4025941f2e4436" category="doc">FabricPool 티어링</block>
+  <block id="a71b75530572e2ae36cf9602a6439d02" category="paragraph">ONTAP 9.19.1P3부터 NetApp AFX는 스토리지 가용 영역에서 비활성(콜드) 데이터를 비용이 저렴한 오브젝트 스토리지 용량 계층으로 계층화하는 FabricPool을 지원합니다. FabricPool은 ONTAP 9.19.1GA에서 기술 미리 보기로 제공되었습니다.</block>
+  <block id="8b212910f6a14582cfdf00d18f645cca" category="section-title">릴리스 지원</block>
+  <block id="14f65bde84faf3d69f57a3081130f581" category="paragraph">AFX 기반 FabricPool은 단계적으로 제공되었습니다:</block>
+  <block id="830959d633d12b20c1647b2b4a30d8f8" category="list-text">*ONTAP 9.19.1GA*: 기술 미리보기 전용입니다. 이 기능은 명시적인 활성화가 필요했으며 프로덕션 환경에서는 지원되지 않았습니다.</block>
+  <block id="d160a7d2d3592265ae283ebeb5e22acd" category="list-text">*ONTAP 9.19.1P3 이상*: AFX에서 FabricPool에 대한 프로덕션 지원.</block>
+  <block id="d36b1361be2803417a261fb5dfa1fad0" category="list-text">*ONTAP 9.20.1*: FabricPool은 별도의 활성화 단계 없이 AFX에서 기본적으로 사용할 수 있으며, 확장성, 성능 및 안정성 향상을 포함합니다. FabricPool은 여전히 ONTAP 9.19.1 이상으로 새로 설치된 클러스터가 필요합니다. 오브젝트 스토어를 구성하고 각 볼륨에 계층화 정책을 설정하기 전까지는 데이터가 계층화되지 않습니다. 기본 계층화 정책은 <block ref="334c4a4c42fdb79d7ebc3e73b517e6f8" prefix=" " category="inline-code"></block>입니다.</block>
+  <block id="387908ba9ffa098a120e6916e49bf68f" category="section-title">AFX에서 FabricPool이 어떻게 다른지</block>
+  <block id="bb973870211714c036732a0ac60156f3" category="paragraph">AFX의 FabricPool은 통합 ONTAP과 동일한 핵심 동작을 유지합니다. 즉, 계층화는 자동적이고 정책 기반이며 클라이언트에게 투명하게 이루어지고, 데이터가 계층 간에 이동할 때 스토리지 효율성 절감 효과가 유지됩니다. 그러나 AFX에는 물리적 애그리게이트가 없고 데이터를 복사하지 않고 노드 간에 볼륨이 이동하기 때문에, FabricPool의 여러 측면이 다르게 작동합니다.</block>
+  <block id="deec4ff19974f12ed781cb9a59064214" category="cell">영역</block>
+  <block id="28a9ff4f236cbca167ba3a3702ed19de" category="cell">오브젝트 저장소 범위</block>
+  <block id="663bf2b19b920cabe748d32e7b4e20c4" category="cell">애그리게이트별로 구성 및 연결됨</block>
+  <block id="3fa6d4a2dc71fa6058a6ce8ad623d68b" category="cell">클러스터 전체에 대해 한 번 구성되며, 클러스터당 하나의 오브젝트 스토어 구성이 필요합니다.</block>
+  <block id="c30c359c20300dd745f67990d0a5332c" category="cell">워크플로 첨부</block>
+  <block id="b2d9c324a326f65fe5785e1400793374" category="cell"><block ref="1d0324ac581b35434290783509862251" prefix="" category="inline-code"></block> 애그리게이트당</block>
+  <block id="ce97d16cfa9bcc28a1aba5852ee296d8" category="cell"><block ref="e67758d6f667ad4f9dd7c700bbfa3db2" prefix="" category="inline-code"></block> 한 번에 구성을 생성하고 전체 클러스터를 연결합니다.</block>
+  <block id="1404e8fd1d750116050e4a33dd92ce79" category="cell">연결 후 기본 티어링 정책</block>
+  <block id="63f2981e7c9dce41ec425a9feaee23da" category="cell">일반적으로<block ref="8805d416ce540c5f2df34af5b18d742b" prefix=" " category="inline-code"></block></block>
+  <block id="337106dacaa3d85d9f4b6a43510870b4" category="cell"><block ref="334c4a4c42fdb79d7ebc3e73b517e6f8" prefix="" category="inline-code"></block> 데이터를 계층화하려면 각 볼륨에 계층화 정책을 설정해야 합니다.</block>
+  <block id="45f1f4f5913cb17f1a353f7ac9bfca7a" category="cell">지원되는 용량 계층</block>
+  <block id="426cb06d81a8c10a51eae4c63f6d32bf" category="cell">StorageGRID, ONTAP S3 및 퍼블릭 클라우드 제공업체</block>
+  <block id="9701477942264fad804f3c0c75d24467" category="cell">StorageGRID 및 ONTAP S3 전용</block>
+  <block id="3daeebad041e5bfd6f3201fcdec79710" category="cell">온도 추적</block>
+  <block id="af3da883904f0e0ba44a51e8d1a364a3" category="cell">각 애그리게이트 블록별로 별도의 냉각 스캔을 실시합니다.</block>
+  <block id="347e00dd8868957a9b419f38071f074b" category="cell">각 볼륨 블록별로, 티어링 스캔에 냉각이 통합되어 있습니다.</block>
+  <block id="f9f58b15e4356c30a21f27e2286e1339" category="cell">이동 후 콜드 데이터는 대상 애그리게이트의 소유가 됩니다.</block>
+  <block id="91fab328e866119b18ebd0c9e00cdeda" category="cell">제로 카피 볼륨 이동은 용량 계층에 계층화된 오브젝트를 그대로 유지합니다</block>
+  <block id="ff02bcc2770a4b94fc83082488a51b85" category="paragraph">오브젝트 저장소 구성 후 볼륨에서 계층화를 활성화하려면 계층화 정책을 설정하십시오:</block>
+  <block id="c178e188a8f6a129c2699ec4ed1b6f04" category="paragraph">계층형 용량은 <block ref="b0f15a747a6b3df0f90c34429f58be83" prefix=" " category="inline-code"></block>에서 스토리지 가용 영역 용량과 함께 보고됩니다.</block>
+  <block id="5a2ebfb8baa378cfcfcba58bbb1380c2" category="section-title">요구 사항</block>
+  <block id="f153780660b52c1b35260eb477682604" category="list-text">AFX의 FabricPool은 ONTAP 9.19.1 이상 버전으로 새로 설치된 클러스터에서만 구성할 수 있습니다. ONTAP 9.18.1 이전 버전에서 업그레이드된 클러스터는 이전 디스크 블록 포맷을 사용하므로 FabricPool을 활성화할 수 없습니다. 디스크 포맷 업그레이드 경로는 없습니다.</block>
+  <block id="326159c274700264dae67a2a7b9029b3" category="list-text">클러스터의 모든 노드는 FabricPool 지원 릴리스를 실행해야 합니다. 릴리스 버전이 혼합된 클러스터에서는 FabricPool을 생성할 수 없으며, 이전 릴리스를 실행하는 노드는 FabricPool이 활성화된 클러스터에 참여할 수 없습니다.</block>
+  <block id="6f85c4dadc04420f4c15802c921fb53c" category="list-text">용량 계층은 NetApp StorageGRID 또는 ONTAP S3여야 합니다.</block>
+  <block id="0c47e6d760382843d5987a921fcda9d6" category="section-title">제한 사항 및 고려 사항</block>
+  <block id="77cbab67709563594207b28c86c85461" category="list-text">*단방향 구성*: 오브젝트 저장소 구성이 생성된 후에는 삭제할 수 없으며, 클러스터를 오브젝트 저장소에서 분리할 수 없습니다. 이는 통합 ONTAP과 동일한 분리 동작입니다.</block>
+  <block id="a1d93839d6f3132f14898c36b41394a0" category="list-text">*되돌리기*: FabricPool이 구성된 클러스터를 AFX에서 FabricPool을 지원하지 않는 릴리스로 되돌릴 수 없습니다.</block>
+  <block id="fc2d6940e6df05424e01df0d65630eca" category="list-text">*단일 오브젝트 저장소*: 클러스터당 하나의 오브젝트 저장소 구성만 지원됩니다. FabricPool Mirror 및 MetroCluster는 지원되지 않습니다.</block>
+  <block id="4ae4c6830cc3cb643caf75ff7faaa7cb" category="list-text">*퍼블릭 클라우드*: 퍼블릭 클라우드 오브젝트 저장소(AWS, Azure, Google Cloud)로의 티어링은 지원되지 않습니다.</block>
+  <block id="40e9a57ca8c47a8425bc8ea1cef2c960" category="list-text">*볼륨 이동*: 용량 계층으로의 최적화된(복사 기반) 볼륨 이동은 지원되지 않습니다. 표준 제로 카피 볼륨 이동은 지원됩니다.</block>
+  <block id="cf7f5b99295c19aa9efb462d1122b978" category="list-text">*지원되지 않는 FabricPool 기능*: 오브젝트 태깅, 클라우드 데이터 보고(비활성 데이터 보고) 워크플로 및 용량 계층 공간 균형 조정은 지원되지 않습니다.</block>
+  <block id="3135379cd1cec5bfbd543dd2443a026b" category="list-text">*용량 계층 규모*: 용량 계층 공간은 클러스터의 노드 수에 따라 확장됩니다. 소규모 클러스터는 대규모 클러스터보다 최대 용량 계층 크기가 더 작습니다.</block>
+  <block id="8225fc7ec2615431569ee26b8552ab28" category="list-text">*자동화*: 통합 ONTAP의 애그리게이트 수준<block ref="a57889fbcb5217d60c7afbb0796a971f" prefix=" " category="inline-code"></block> 명령을 위해 작성된 스크립트는 AFX의 클러스터 수준 오브젝트 저장소 명령을 사용하도록 업데이트해야 합니다.</block>
+  <block id="d3b486d94b0189d2e06102218b96ad37" category="inline-link-macro">ONTAP의 FabricPool</block>
+  <block id="5e8756a581db74048e537c662324e006" category="paragraph">FabricPool 개념 및 계층화 정책에 대한 자세한 내용은 <block ref="7dc140eb02cdd6e6c498b87e782da6cd" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="bb7108905d83623d7e3dd70172d74371" category="list-text">고성능 NAS 및 오브젝트에 중점을 두기 때문에 NetApp AFX 솔루션에서 블록 워크로드가 제거되었습니다. FCP, iSCSI 또는 NVMe 데이터 프로토콜은 지원되지 않습니다. 블록 워크로드의 경우 NetApp ASA 또는 통합 ONTAP 시스템을 사용하십시오.</block>
+  <block id="53d0b2b02ca44b7ebc9c15c5d4e6f07e" category="list-text">분산(Disaggregated)은 분리(de-aggregated)와 동의어로, 애그리게이트가(적어도 물리적 스토리지 관리 개념으로서) 제거되었음을 의미합니다. 물리적 애그리게이트의 제거는 ONTAP에서의 용량 관리를 단순화할 뿐만 아니라 단일 용량 풀을 허용하는 메커니즘도 제공합니다.</block>
+  <block id="55590c51530002a1a59637b3722fb3bd" category="list-text">애그리게이트가 제거됨에 따라 애그리게이트별 기능도 함께 제거됩니다. 예를 들어, MetroCluster는 사이트 장애 조치 기능을 위해 애그리게이트 수준 미러링을 활용합니다. 따라서 MetroCluster도 NetApp AFX에서 제거됩니다. 대신 사이트 장애 조치 기능은 ONTAP 9.19.1GA에 도입된 NAS용 SnapMirror 액티브 싱크에서 제공합니다. AFX에서 NAS용 SnapMirror 액티브 싱크는 4노드 클러스터에서만 FlexVol 볼륨을 지원합니다.</block>
+  <block id="b1515aaa4fb83d50e41b32b0c005d3f3" category="list-text">콜드 데이터 계층화 기능인 FabricPool은 애그리게이트별로 제공되었기 때문에 원래 NetApp AFX에서 사용할 수 없었습니다. FabricPool은 AFX에 맞게 재설계되었으며 ONTAP 9.19.1P3(9.19.1GA의 기술 미리 보기)부터 일부 제한 사항과 함께 지원됩니다. 자세한 내용은 <block ref="18c9955e6c471ad4b30eb411e1c74081" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="7180402fb3362348b950f7321d2e1cdb" category="list-text">가상화를 위한 NFS 복사 오프로드는 GDD(Granular Data Distribution)를 사용하는 FlexGroup 볼륨에서 지원되지 않습니다. AFX의 FlexGroup 볼륨에 대해 GDD가 기본적으로 활성화되어 있습니다.</block>
+  <block id="fd6289141e29046c0da578c33edb4713" category="inline-link-macro">다음: FabricPool 계층화</block>
+  <block id="167c13a98284d951b1a8de397156c646" category="cell"><block ref="167c13a98284d951b1a8de397156c646" category="inline-link-macro-rx"></block></block>
+  <block id="6a4d6be656ed3c06228693f251ac7b79" category="section-title">ONTAP 9.20.1의 FlexGroup 변경 사항</block>
+  <block id="6d74ce36419226e8aa8b6bd394339ae3" category="paragraph">ONTAP 9.20.1은 FlexGroup 프로비저닝에 스토리지 프로파일을 추가합니다. <block ref="1962d1800b1b2de0142464ebd065a721" prefix=" " category="inline-code"></block>을 <block ref="4784dd0ffa42c3d1b43b0afd079dfc17" prefix=" " category="inline-code"></block>와 함께 지정하거나(또는 System Manager 및 REST API의 스토리지 프로파일 설정 사용) 두 가지 프로파일 중 하나를 선택합니다.</block>
+  <block id="9e9369d43e291467037dd213d8ca67ac" category="list-text">*standard* -- 기존 AFX 동작입니다. ONTAP은 노드당 10개의 구성 요소를 생성하며, 각 구성 요소가 권장 최소 크기인 100GB를 충족하도록 더 작은 FlexGroup 볼륨에 대해서는 그 수를 줄입니다.</block>
+  <block id="a09ababb42dcb05f6a9386ca61596c53" category="list-text">*성능* -- ONTAP은 노드당 항상 10개의 구성 요소를 모두 생성하므로 FlexGroup 볼륨은 최소 100GB × 10 × 노드 수(예: 4노드 클러스터의 경우 4TB) 이상이어야 합니다. 이 크기 미만으로 생성하면 구성 요소 수를 줄여 사용하는 대신 실패합니다. 또한 ONTAP은 최소 처리량 하한값만 있고 상한값은 없는 사전 정의된 QoS 정책 그룹을 연결하므로 경합 상황에서 볼륨의 우선순위가 지정됩니다. 이 프로필은 사용자 지정 QoS 정책 그룹과 함께 사용할 수 없습니다.</block>
+  <block id="0988b8bcc27d6efbe62c0606d83dc61d" category="paragraph">ONTAP 9.20.1에서는 스토리지 프로필이 생성 시 설정되며 이후에는 변경할 수 없습니다.</block>
+  <block id="90057b44a60a3c1f0eb49fa9794c934d" category="paragraph">ONTAP 9.20.1은 또한 FlexGroup 볼륨에서 스냅샷 세트를 삭제할 때 회수되는 공간의 양을 계산합니다. <block ref="fa47565e58bf98c06c4d7986f7fbec38" prefix=" " category="inline-code"></block>, System Manager의 *회수 가능 공간 계산* 작업 또는 비동기 작업으로 계산을 실행하는 REST API를 사용하십시오. 다음 사항에 유의하십시오.</block>
+  <block id="6ccc2c48616394c880ef3add1bfc37e1" category="list-text">결과는 지정된 스냅샷을 모두 한꺼번에 삭제하여 확보된 공간이며, 각 스냅샷의 개별 값의 합이 아닙니다.</block>
+  <block id="5eebc7c386ef14384658ed61d5d61129" category="list-text">요청에는 최대 256개의 스냅샷이 포함될 수 있으며, 볼륨당 한 번에 하나의 계산만 실행됩니다.</block>
+  <block id="45aef4f6770a640215930ab1a95cfa02" category="list-text">FlexCache 원본 또는 캐시 볼륨에서는 계산이 지원되지 않습니다.</block>
+  <block id="0d6a68188b5a358a69e29d68e343f649" category="list-text">클러스터의 모든 노드는 ONTAP 9.20.1을 실행해야 합니다.</block>
+  <block id="6f7a6258d45abccf6c7fc964b4278272" category="inline-link-macro">이전: FabricPool 계층화</block>
+  <block id="f4bda9b3ce59e484a0762375cfb62115" category="cell"><block ref="f4bda9b3ce59e484a0762375cfb62115" category="inline-link-macro-rx"></block></block>
+  <block id="35b41696e45e367de09cfb29e1195fa7" category="paragraph">통합 ONTAP 클러스터에서 HA 쌍 간의 NVRAM 카드는 서로 직접 연결됩니다. NetApp AFX는 NVRAM 복제를 백엔드 클러스터 네트워크로 이동합니다. 결과적으로 HA 파트너 노드는 노드 간 엄격한 거리 제한을 받지 않습니다. 대신 HA 파트너는 백엔드 클러스터 스위치에서 지원하는 케이블 및 광 케이블 거리 내에서 서로 다른 랙이나 행에 배치될 수 있습니다. 지원되는 케이블링에 대한 자세한 내용은 <block ref="3844b91710934dea50da7fd25206c584" category="inline-link-macro-rx"></block> 및 <block ref="9c839fcdfb8699a63c787254d7b1ae03" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="21a4238e95936ff859b100b78921ab16" category="list-text">볼륨이 파트너 노드로 초기 페일오버를 수행하면 AFX는 클러스터 내의 다른 생존 노드에 볼륨을 재분배합니다. 이는 제로 카피 볼륨 이동을 통해 가능합니다.</block>
+  <block id="6132a9aed77dfd6876c2b5cf8997483f" category="paragraph">ONTAP은 RAID 그룹, 특히 디스크 오류 발생 시 3중 패리티 보호를 제공하는 RAID-TEC을 통해 디스크에 대한 데이터 보호와 성능의 조화를 제공합니다. RAID-TEC은 RAID 그룹 내에서 최대 3개의 동시 드라이브 장애를 견딜 수 있습니다. 통합 ONTAP에서 각 노드는 자신이 소유한 드라이브로 자체 RAID 그룹을 구성하며, RAID-TEC 그룹당 3개의 패리티 드라이브를 사용하고 RAID 그룹 외부에 최소 1개의 스페어 드라이브를 유지합니다. 따라서 드라이브를 소유한 모든 노드는 패리티와 스페어 모두에 드라이브를 할당합니다.</block>
+  <block id="90eea72d4ade0af93a041d4a4198b041" category="paragraph">NetApp AFX는 여전히 RAID-TEC를 활용하지만, RAID 그룹 크기를 96개 드라이브로 늘리고, RAID 그룹당 3개의 패리티 드라이브와 전체 스토리지 가용 영역에서 공유하는 1개의 예비 드라이브를 사용합니다. 더 큰 RAID 그룹은 전반적인 성능을 향상시키며, SSD의 낮은 고장률, 더 많은 드라이브에 걸쳐 더욱 균등하게 분산된 작업, 그리고 NetApp AFX의 패리티에서 데이터 드라이브로의 재구축 개선이 결합되어 드라이브 장애 노출을 최소화합니다.</block>
+  <block id="7fb54b12297f9f9252b3d99f6b071791" category="paragraph">다음 표는 노드당 쉘프 1개, RAID-TEC 그룹 1개, 스페어 1개를 사용하는 4노드 통합 ONTAP 클러스터 및 NetApp AFX 클러스터에서 96개 드라이브(완전히 채워진 쉘프 4개)의 사용 가능한 원시 용량을 대략적으로 나타냅니다.</block>
+  <block id="4872152a0e95d93cba1efe0bcdcbaf88" category="paragraph">*대략적인 원시 용량 비교, 드라이브 96개 기준 – Unified ONTAP 및 NetApp AFX*</block>
+  <block id="69c1dd9ea081778069b2460bf86c2188" category="cell">~1224TB</block>
+  <block id="2b3ee194867a37c5d347c705ac046812" category="cell">~1407.6TB (+183.6TB)</block>
+  <block id="1ae1ecf2288bd6dd848c25302e21cbea" category="cell">~2448TB</block>
+  <block id="c0b5e6800d26b32bea7c727621b10c12" category="cell">~2815.2TB (+367.2TB)</block>
+  <block id="7a01f3dcae8ff82e8dec3d6238c8b2a3" category="cell">61.4 TB</block>
+  <block id="49510495e8b3b638874a64f482523fbe" category="cell">~4912TB</block>
+  <block id="3654f36a6314a14cd61884a6b12e428c" category="cell">~5648.8TB (+736.8TB)</block>
+  <block id="8bb2733fd30be198ae6c6255e0028c7f" category="paragraph">전역 중복 제거는 볼륨 간 백그라운드 중복 제거의 일부로 실행됩니다. 인라인 중복 제거는 볼륨 내 및 노드의 애그리게이트 내에서 계속 작동하므로 노드 간 절감 효과는 백그라운드 중복 제거가 실행된 후에 나타납니다. 다음 사항을 유의하십시오.</block>
+  <block id="03dc1809bf16bfb730c5f39238bff251" category="list-text">ONTAP 9.19.1에서는 암호화된 볼륨은 전역 중복 제거 대상이 아닙니다.</block>
+  <block id="2b8ba4acd218437995550b577a404617" category="list-text">볼륨이 참여하려면 볼륨 간 백그라운드 중복 제거가 활성화되어 있어야 합니다.</block>
+  <block id="4c7b2624162cada7b26ea6c80d10b3ac" category="list-text">전역 중복 제거 절감 효과는 전체 스토리지 가용 영역 절감 효과에 포함되며 별도로 보고되지 않습니다.</block>
+  <block id="4f9c38fc955d1c4f2200d8822539625a" category="section-title">ONTAP 9.20.1의 스토리지 효율성 변경 사항</block>
+  <block id="5b4982cee8c6aeb7c3d7c4fea8db6a92" category="paragraph">ONTAP 9.20.1에는 통합 ONTAP 및 NetApp AFX 모두에 대해 다음과 같은 스토리지 효율성 변경 사항이 포함되어 있습니다:</block>
+  <block id="58a2553cc32987d7494728398938e556" category="list-text">*축소 가능한 데이터를 기반으로 한 데이터 축소 비율* -- ONTAP은 논리적 및 물리적으로 축소 가능한 데이터(압축 또는 중복 제거에 성공한 데이터)와 축소할 수 없었던 데이터를 제외한 데이터 축소 비율을 보고합니다. 이 비율은 <block ref="951ed22bf58384ff36a7ccfbbbe21953" prefix=" " category="inline-code"></block>, <block ref="3c74c42e64e78be5f9347581b897489c" prefix=" " category="inline-code"></block>, REST API 및 System Manager 용량 보기에서 확인할 수 있습니다. 볼륨 수준 및 애그리게이트 수준 비율에는 전역 중복 제거 절감 효과가 포함되지 않으며, 스토리지 가용 영역 및 클러스터 수준 비율에는 모든 절감 효과가 포함됩니다. 기존 <block ref="72274597f565e5120414f9f0b5cca52d" prefix=" " category="inline-code"></block> 및 <block ref="fb5be496b0b960f3eee21dbdd24f9169" prefix=" " category="inline-code"></block> 명령은 <block ref="b8c0c98c8c8e5b32bf1f49d25a0cb9f3" prefix=" " category="inline-code"></block> 명령 제품군으로 대체되었으므로 해당 출력을 구문 분석하는 스크립트를 업데이트해야 합니다.</block>
+  <block id="406e7a7101a05bf3631e5dbe5285fcc1" category="list-text">*자동 중복 제거 스케줄러 개선 사항* -- 클라이언트 I/O 여유 공간이 있을 경우 백그라운드 중복 제거를 노드당 최대 8개의 동시 세션(기존 4개에서 증가)으로 실행할 수 있어 비용 절감 효과를 더 빨리 확인할 수 있습니다. 이 변경 사항은 기본적으로 활성화되며 새로운 명령어가 추가되지 않습니다.</block>
+  <block id="c29689722a49729c3f4cffbfb25749da" category="list-text">*마이그레이션 후 읽기 속도 향상* -- QuickAssist 기술이 없는 시스템(AFF A400 등)에서 압축된 데이터가 AFX로 이동될 때, ONTAP은 읽기 지연 시간과 CPU 사용량을 줄이기 위해 액티브 파일 시스템의 이전 압축 블록을 변환합니다. ONTAP은 변환 중 공간 부족을 방지하기 위해 마이그레이션된 볼륨을 (압축 절감량에 5% 버퍼를 더한 만큼) 확장할 수 있습니다. 스냅샷에만 저장된 데이터는 변환할 수 없습니다.</block>
+  <block id="b213a3ab420f4bf0db89f88b266783d5" category="paragraph">ONTAP 9.20.1부터 통합 ONTAP AFF 클러스터는 공간 및 성능을 기반으로 FlexVol 볼륨의 균형을 자동으로 재조정할 수도 있습니다(클러스터 내 재조정). 이러한 이동은 애그리게이트 간에 데이터를 복사하므로 시간이 더 오래 걸리고 대상에 여유 공간이 필요합니다. AFX는 이 기능을 사용하지 않습니다. AFX의 볼륨 이동은 데이터를 복사하지 않으며, 스토리지 가용 영역은 이미 모든 노드에서 용량을 공유하므로 AFX는 성능만을 기준으로 볼륨 균형을 조정합니다.</block>
+  <block id="18c9955e6c471ad4b30eb411e1c74081" category="list-text"><block ref="18c9955e6c471ad4b30eb411e1c74081" category="inline-link-macro-rx"></block></block>
+  <block id="53c75ec69a7fb0506ed268092ed6497a" category="paragraph">NetApp AFX는 ONTAP을 실행하므로 ONTAP과 동일한 보안을 사용합니다. NetApp AFX는 통합 ONTAP과 동일한 암호화 모듈을 사용합니다. FIPS 140 인증은 제품이 아닌 암호화 모듈에 적용되므로 NetApp AFX의 현재 인증 상태에 대해서는 NetApp 계정 팀에 문의하십시오. NetApp AFX는 또한 통합 ONTAP과 동일한 보안 암호 지원을 활용합니다.</block>
+  <block id="406538dccada9b910ea10a7b15f6fee4" category="paragraph">AFX에는 몇 가지 복제 관련 고려 사항이 있습니다:</block>
+  <block id="a7b31cdeb99d400bda42effae8a847c2" category="list-text">통합 ONTAP 시스템으로 복제되는 FlexGroup 볼륨은 고급 용량 균형 조정을 지원하기 위해 대상에서 ONTAP 9.16.1 이상을 실행해야 합니다.</block>
+  <block id="b7331d48a6a7b94a160edf0d56b28f5b" category="list-text">SnapMirror 액티브 동기화는 4노드 AFX 클러스터에서만 FlexVol 볼륨을 지원합니다.</block>
+  <block id="64c1e8c882a299aaf408e5bd042b7b54" category="list-text">SnapMirror Synchronous는 최대 24개 노드로 구성된 AFX 클러스터에서 지원되며, 대용량 디렉터리 지원이 활성화된 볼륨에서는 지원되지 않습니다.</block>
+  <block id="6963e7c38826056cd7e8382e30e74f99" category="inline-link-macro">32노드 기능 예외</block>
+  <block id="cbdbc348dee987987cf6b83a4d45674c" category="list-text">더 큰 클러스터에 대한 다른 제한 사항은 <block ref="d9bc383eb00b63c6a07cec941270a297" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="1b44753d6b0b688ec549eaa4190eb38c" category="inline-link-macro">Cisco Nexus 9300-GX2 데이터시트</block>
+  <block id="7915074d59832c1c9f0d33a700d4acda" category="inline-link-macro">Cisco N9800 시리즈 데이터시트</block>
+  <block id="1eb5d1a7d99e7308a8798725ec6bca07" category="list-text">자세한 내용은 <block ref="0700163e659a06aa0b13425d3d3d9f2b" category="inline-link-macro-rx"></block>(9332D-GX2B 및 9364D-GX2A) 및 <block ref="99134406746cf9e536f55e8896bb8703" category="inline-link-macro-rx"></block>(9808)을 참조하십시오.</block>
+  <block id="f7e5307453e4c5e2f8c386af8277411d" category="cell">Cisco Nexus 9808 (ONTAP 9.19.1P5 이상) 또는 <block ref="9c839fcdfb8699a63c787254d7b1ae03" category="inline-link-macro-rx"></block>에 명시된 대로</block>
+  <block id="daf21acce817dd76056d5396a3c367be" category="admonition">Cisco Nexus 9808은 ONTAP 9.19.1P5 이상에서 지원됩니다. 이전 ONTAP 9.19.1 릴리스에서는 Cisco Nexus 9332D-GX2B 및 9364D-GX2A만 지원합니다.</block>
+  <block id="d887d673786c89f5f2a5077f32d9fedc" category="paragraph">32노드 클러스터는 TLC 드라이브(최소 8개의 셸프)를 사용할 경우 노드 대 셸프 비율이 4:1을 넘지 않아야 하며, QLC 드라이브(최소 16개의 셸프)를 사용할 경우 2:1을 넘지 않아야 합니다. 다음 표의 셸프 개수는 TLC 드라이브를 기준으로 합니다. QLC 드라이브를 사용하는 32노드 AFX 1K 클러스터에는 최소 64개의 스위치 포트(노드 포트 32개 및 셸프 포트 32개)가 필요하며, 이는 Cisco Nexus 9364D-GX2A의 사용 가능한 포트 62개를 초과합니다.</block>
+  <block id="b1d5f0f6ee5cef5507178dee94e70d6e" category="list-text">15.3TB(TLC)</block>
+  <block id="73a81b2cf6c99bbc497465462ff6ec4a" category="list-text">30.6TB(QLC)</block>
+  <block id="c5ab4653ebfa1e5436b93f91fc952fa5" category="list-text">61.4TB(QLC)</block>
+  <block id="74c379cc8ddeac18fdcbb1933b5acf68" category="inline-link-macro">NVA-1184: NVIDIA DGX SuperPOD 및 NVIDIA DGX GB300 시스템을 탑재한 NetApp AFX 스토리지 시스템</block>
+  <block id="3b0ccbe02261dd982ed68c5e24932add" category="inline-link-macro">NVA-1185: NVIDIA DGX SuperPOD 및 NVIDIA DGX B300 시스템을 탑재한 NetApp AFX 스토리지 시스템</block>
+  <block id="4c06c65345f15196eaee8b7c89fa6574" category="paragraph">NetApp AFX는 TLC 및 QLC 플래시 유형을 모두 활용할 수 있습니다. 15.3TB 드라이브는 TLC 모델이고, 30.6TB 및 61.4TB 드라이브는 QLC 모델입니다. AFX 클러스터에서는 TLC와 QLC 드라이브를 혼합하여 사용할 수 없으며, 스토리지 가용 영역에서 드라이브 용량을 혼합하여 사용할 수 없습니다. TLC 및 QLC 구성 모두 NVIDIA DGX SuperPOD 스토리지 성능 요구 사항을 충족할 수 있습니다. NetApp 테스트에서 TLC 쉘프 1개 또는 2개, 또는 QLC 쉘프 2개를 사용한 AFX 1K 구성은 DGX SuperPOD 확장 가능 장치 1개에 대한 요구 사항을 초과했습니다. 검증된 구성에 대해서는 <block ref="720bcefd485a347c030756387cfce6dd" category="inline-link-macro-rx"></block> 및 <block ref="7ebc5ab287812fdff12c3002e55cd8b6" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="def4fdf37733629023f957cf7cc9c4da" category="list-text">32 (9.19.1GA, 제한된 기능 세트; 더 폭넓은 기능 지원을 위해 9.19.1P5 이상으로 업그레이드하십시오. <block ref="7cee51cb451ff7308783158ac1db2ef3" category="inline-link-macro-rx"></block> 참조)</block>
+  <block id="bb0ab4c5f3f25338f0aac31f224215f0" category="list-text">32 (9.19.1P5, 대부분의 기능; 참조 <block ref="d9bc383eb00b63c6a07cec941270a297" category="inline-link-macro-rx"></block>)</block>
+  <block id="4fd2f3140f9a1ba01c3239c4129d5107" category="list-text">20PB (9.19.1RC0, 32노드 AFX 1K 클러스터용 초기 제한 릴리스)</block>
+  <block id="f2b6c8b00c7db0694fa9e2728ceb7a73" category="list-text">약 2,500만 개 (9.20.1 이상 버전, maxdirsize를 4GB로 설정했을 경우)**</block>
+  <block id="d361fe1b6fc97157553a3e35b6b8640f" category="list-text">200 (9.20.1 이상)</block>
+  <block id="ea7e26867c74519b246be128bd7a4bfa" category="cell">오리진별 최대 쓰기 백 FlexCache 개수</block>
+  <block id="d3d9446802a44259755d38e6d163e820" category="list-text">10</block>
+  <block id="14398e00f4ace7af98eb14c131fd2af2" category="list-text">50 (9.20.1 이상)</block>
+  <block id="5b79d6f4a83da3091b4a743192ea3cbc" category="list-text">2,500 (9.20.1 이상)</block>
+  <block id="034f8efbd4a32d76a8746d57e3a14ea8" category="cell">SnapMirror 동기식 볼륨 및 SnapMirror 활성 동기화 볼륨</block>
+  <block id="0e9bf0627bec531c37bef0cc5253c245" category="list-text">HA 쌍당 400</block>
+  <block id="66a5ce13552ec1c671d49c9145097754" category="list-text">HA 쌍당 600개(9.20.1 이상 버전)</block>
+  <block id="c9a5cef763d47ddd173ab439491c6123" category="list-text">클러스터당 400개</block>
+  <block id="4a060d6cdc72a75114a504a338f4d4ab" category="list-text">클러스터당 600개(9.20.1 이상, 4노드 클러스터에서만 NAS용 SnapMirror 활성 동기화)</block>
+  <block id="a3015bc77760f1818e090c141615d996" category="paragraph">_**대용량 디렉터리 지원은 기본적으로 비활성화되어 있습니다. 이 기능을 사용하려면 공용 디렉터리 인덱스 전송을 활성화하고 볼륨 maxdirsize를 기본값인 320MB에서 4GB로 늘려야 합니다. SnapMirror 동기식, SVM 마이그레이션 및 논리 디렉터리 복제는 이 기능이 활성화된 볼륨에서 지원되지 않습니다._</block>
+  <block id="1d4066b1dd675a28469f47c70f1ed0fd" category="paragraph">ONTAP 9.20.1은 NetApp AFX 노드 수, 총 용량, 셸프 수 또는 드라이브 수 최대치를 변경하지 않습니다.</block>
+  <block id="b170d65fe9f1713a64f6fd71e87daeb4" category="paragraph">NetApp AFX CLI의 유일한 실질적인 차이점은 추가된 항목과 제거된 항목에 관한 것입니다(<block ref="aea6aabdefeda8105b1398fa70bfbf04" category="inline-link-macro-rx"></block>에서 다룬 바와 같이). 기능(애그리게이트 또는 MetroCluster 등)이 제거된 경우 해당 명령은 더 이상 사용할 수 없거나 작동하지 않습니다. 예를 들어 <block ref="ea4c1656b23300f9ca56594937dc6d55" prefix=" " category="inline-code"></block> 명령 디렉토리는 여전히 표시되지만 해당 명령은 AFX에서 작동하지 않습니다.</block>
+  <block id="adc526e8847a15ac6cd3d962f3e69abb" category="paragraph">다음은 NetApp AFX 클러스터에서 관리자 권한으로 사용할 수 있는 최상위 명령 디렉토리를 보여줍니다. <block ref="d38635dc6a45447e1425453f8461347e" prefix=" " category="inline-code"></block> 및 <block ref="5bc109280e5e43f1dff47cc509d93c25" prefix=" " category="inline-code"></block> 디렉토리는 NetApp AFX에 새로 추가된 항목입니다.</block>
+  <block id="fdeca500f6ed450defa3464f8aa9eb71" category="paragraph">NetApp AFX는 또한 대부분의 ONTAP REST API 호출을 유지하기 위해 상당한 노력을 기울이고 있습니다. 즉, REST API를 기반으로 자동화 툴 제품군을 생성한 경우 대부분의 경우 계속 사용할 수 있습니다. 주요 예외 사항으로는 애그리게이트, MetroCluster, SAN 및 일부 성능 카운터가 있습니다. 전체 REST API 문서는 \https://clus_mgmt_ip/docs/api 로 이동하여 NetApp AFX 클러스터의 System Manager 내에서 확인할 수 있습니다.</block>
+  <block id="524e6ff1f41923fbc9a0e6f8ecddcbf6" category="list-text">NetApp Harvest (25.11.0 이상 버전)</block>
+  <block id="45699291c017a65a90e4bb25860f4315" category="list-text">NetApp Active IQ Unified Manager</block>
+  <block id="5d00e1a054dff44364da7205922b3fe0" category="admonition">이 페이지에서 참조하는 벤치마킹 저장소의 스크립트는 커뮤니티 샘플이며 NetApp에서 지원하지 않습니다. 사용하기 전에 비프로덕션 환경에서 검토 및 테스트하십시오.</block>
+  <block id="b3c494070c7098bd349c69f21319c09c" category="admonition">이 페이지의 설정은 격리된 성능 테스트 환경을 위한 것입니다. 슈퍼유저 액세스를 부여하는 엑스포트 규칙, 777의 UNIX 권한, 진단 권한이 필요한 명령 등 이 중 일부는 보안을 약화시킵니다. 보안 요구 사항에 대해 검토하지 않고 이러한 설정을 프로덕션 시스템에 적용하지 마십시오. 진단 권한은 이 가이드 또는 NetApp 지원팀의 지시가 있는 경우에만 사용하십시오.</block>
+  <block id="6cf889e5258e053e9c09d175c830df10" category="cell">tcp-max-xfer-size</block>
+  <block id="87709f89a8ba8cf78b582aa9023a85da" category="cell">chown-mode</block>
+  <block id="46d65a50d77f12b530d95db1e8b0e547" category="cell">무제한</block>
+  <block id="48b4789a6a23e2782231af7121375385" category="paragraph">읽기 및 쓰기 위임은 기본적으로 비활성화되어 있으며 명령에서 설정되지 않습니다.</block>
+  <block id="bf4291d3d91ed19264b7e6395bd6600c" category="admonition">NetApp 랩 테스트에서 RDMA는 대부분의 워크로드에서 지연 시간을 줄이고 처리량을 약 10~30% 증가시켰습니다. 결과는 워크로드 및 구성에 따라 다릅니다. RDMA를 통한 NFS에 대해서는 <block ref="50b4b0365a5cdeb0b8e0ea0dcc899ed5" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
+  <block id="717a6b8e432dc2baea16f5c0908a5889" category="admonition"><block ref="f9c5d86eaa7137e66dc028dd0c13b1d9" prefix="" category="inline-code"></block>은(는) 이전 릴리스에서 4G로 설정할 수 있지만, 대용량 디렉토리 지원이 포함된 ONTAP 9.20.1부터는 기본값인 320MB(최대 약 2,500만 개 파일)보다 큰 디렉토리가 지원됩니다. 대용량 디렉토리 지원은 기본적으로 비활성화되어 있으며, 이를 사용하는 볼륨에서는 SnapMirror Synchronous 및 SVM 마이그레이션이 지원되지 않습니다. <block ref="8057bcb5fa3400871df7c7ff4e1295c3" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="6322a67033ecabf06dc8c2ae606e4352" category="paragraph">워크로드가 FlexGroup 볼륨에 호스팅된 VMware 데이터스토어인 경우, GDD(Granular Data Distribution)를 비활성화하여 볼륨을 생성하십시오. GDD는 AFX에서 기본적으로 활성화되어 있으며 가상화를 위한 NFS 복사 오프로드에서는 지원되지 않습니다. 자세한 내용은 <block ref="1825109c6e1c67edd90c86967a6829bb" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
+  <block id="890172c555cb29aba6f300fd8cb2a9fd" category="paragraph">기존 볼륨에서는 GDD를 비활성화할 수 없습니다. GDD가 비활성화된 볼륨에서 <block ref="96b5340b76b54e7dc32c68be4f9de8a2" prefix=" " category="inline-code"></block>을(를) 실행하면 GDD가 활성화되며 <block ref="f17aaabc20bfe045075927934fed52d2" prefix="(" category="inline-code"></block>), 이 또한 되돌릴 수 없습니다.</block>
+  <block id="e470cc682ecfcb1a3c9d2ac3d152ce28" category="paragraph">ONTAP 9.19.1 이상을 실행하는 AFX에서는 전역 중복 제거가 볼륨 간 백그라운드 중복 제거를 통해 수행되므로, <block ref="f3871595a2707db43c30e9f0c8c2ee68" prefix=" " category="inline-code"></block>을(를) 비활성화하면 스토리지 가용 영역 전체의 전역 중복 제거도 비활성화됩니다. 상태를 확인하려면 <block ref="bab36372f5e31485dcae5a61774a85b7" prefix=" " category="inline-code"></block>을(를) 실행하십시오.</block>
+  <block id="185c396cb935f92fa927f37c31730ad6" category="paragraph">ONTAP 9.20.1부터 새 볼륨은 기본적으로 적응형 크로스 파일 순차 읽기를 사용하며, 이는 순차 파일 액세스가 있는 디렉토리에 대해 프리페칭을 자동으로 조정하므로 일반적으로 수동 미리 읽기 튜닝이 필요하지 않습니다. 9.20.1로 업그레이드하기 전에 생성된 볼륨은 기존 설정을 유지합니다.</block>
+  <block id="9786c0e54cb054d92e1f60283694e94c" category="admonition">이 페이지의 성능 결과는 통제된 구성의 NetApp 내부 랩 테스트에서 도출된 것이며 성능을 보장하지 않습니다. 실제 결과는 하드웨어, 네트워크, 클라이언트 및 워크로드 특성에 따라 달라집니다.</block>
+  <block id="bdfd1148ce38206f9b7cdc1f19fdf5e3" category="paragraph">ONTAP 9.19.1 버전부터 노드 대 셸프 포화 비율은 최소 4:1이며, 8:3까지 가능합니다. 32노드 클러스터의 경우, TLC 드라이브 사용 시 노드 대 셸프 비율은 4:1을 초과해서는 안 되며, QLC 드라이브 사용 시에는 2:1을 초과해서는 안 되고, 최소 8개의 셸프가 필요합니다.</block>
+  <block id="35566aa916e7b4384d3a4e145dfa0b93" category="list-text">4개의 AFX 1K 노드, 4개의 데이터 인터페이스</block>
+  <block id="90ff0c34015aac5ae5980918faac0cd3" category="paragraph">위 구성은 4노드 클러스터에서 사용 가능한 최대 읽기 속도(~140GB/s 중 약 134GB/s)에 매우 근접했으며, 4노드 클러스터의 최대 쓰기 속도(~40GB/s)에 도달했습니다.</block>
+  <block id="f68849e97d43c37e5f16386c2f3804f4" category="paragraph">cross_file_sequential_read는 파일 이름을 기반으로 다음에 읽을 파일을 예측하고 클라이언트가 읽기 호출을 실행하기 전에 해당 파일에 대한 미리 읽기를 시작합니다. 예측 로직은 디렉토리의 모든 파일이 단조롭게 증가하는 숫자 접미사(예: file1, file2, file3)가 있는 명명 패턴을 따른다고 가정합니다. 디렉토리의 모든 파일은 10진수 또는 16진수 번호 매기기를 사용하여 이 패턴을 따라야 합니다. 파일 이름은 최대 255자까지 지정할 수 있습니다. 이 로직은 확장자에 구애받지 않으며 현재 파일 이름만을 기반으로 현재 디렉토리에서 다음 파일 이름 세트를 생성합니다. 이전에 10진수(base-10) 번호 매기기를 사용하여 생성된 파일 이름이 디렉토리에 존재하지 않는 경우 16진수 번호 매기기를 사용하여 이름을 다시 생성합니다. 생성된 파일 이름이 존재하지 않으면 해당 세트에 대해 프리페치가 실행되지 않습니다. 다음 클라이언트 읽기가 실행되면 프리페치가 재개됩니다.</block>
+  <block id="b66464389f8932744b7c5d632dd3ba4d" category="paragraph">NetApp 연구실 테스트에서 이러한 옵션을 활성화한 경우, <block ref="c5319e7fde85cb16e594df8068a7e621" category="inline-link-macro-rx"></block> 성능 벤치마크는 30개 클라이언트(NFSv3 및 SMB3)와 34개 클라이언트(NFSv4.1)에서 초당 30프레임으로 30,000개의 4K 프레임을 단 하나의 프레임 손실 없이 읽을 수 있었습니다.</block>
+  <block id="d4250155647e622fca501e83ed88dde4" category="paragraph">파일 간 순차 읽기는 주로 미디어 워크로드를 위해 설계되었지만, AI 학습 및 추론 등 액세스 패턴과 파일 이름이 예측 가능한 기타 읽기 중심 워크로드에서도 이점을 얻을 수 있습니다.</block>
+  <block id="aeb05502f16579619a7a35d7059783ce" category="section-title">ONTAP 9.20.1의 적응형 파일 간 순차 읽기</block>
+  <block id="434a70463b071caa3bde6553711e05ed" category="paragraph">ONTAP 9.19.1에서는 각 볼륨에서 파일 간 순차 읽기를 수동으로 구성해야 했으며, 항상 고정된 수의 파일을 미리 가져왔습니다. ONTAP 9.20.1은 파일 간 사전 가져오기의 이점을 누릴 수 있는 디렉터리를 자동으로 감지하고 노드의 CPU, 메모리 및 디스크 읽기 대역폭을 기반으로 런타임에 미리 가져올 파일 수를 계산하는<block ref="88a855918d83edc225d5018830f676a3" prefix=" " category="inline-code"></block> 모드를 추가합니다. ONTAP 9.20.1에서 생성된 새로운 FlexVol 및 FlexGroup 볼륨은 AFX 및 AFF A1K, A90, A50, A30 시스템에서 기본적으로 이 모드를 사용합니다. 9.19.1에서 생성된 볼륨은 업그레이드 후에도 기존<block ref="623a9f3da6a1fc87ef08e178fc0716aa" prefix=" " category="inline-code"></block> 설정을 유지합니다. 파일 간 순차 읽기는 NFS 및 SMB 워크로드에 적용됩니다.</block>
+  <block id="2bcfa3f848b6cddd1f0baec6211efe0c" category="paragraph">볼륨에서 비활성화하려면 <block ref="f76c5cf4cb5c6ececcbc52eebc2d54e9" prefix=" " category="inline-code"></block>을(를) 설정하십시오(고급 권한).</block>
+  <block id="8f519044922817593018fa66c68b1275" category="list-text">최신 NFS 클라이언트의 필요성: NFSv4가 처음 출시된 시점으로부터 시간이 흐른 지금과 같이 현대적인 NFS 환경에서는 이러한 우려가 줄어들고 있습니다. 현재 사용되는 거의 모든 운영 체제에는 NFSv4를 완벽하게 지원하는 NFS 클라이언트가 포함되어 있지만, 필요한 NFSv4.x 패키지가 없는 레거시 시스템도 여전히 존재합니다. 실제로 일부 애플리케이션은 여전히 이전 버전의 NFS를 사용해야 합니다.</block>
+  <block id="3691dea90484d0e7ec007111b2d50349" category="section-title">순차 읽기 향상: NFSv4.1용 다중 경로 IO</block>
+  <block id="d8dbd45537d1a426ca974f7e0af4b4c1" category="paragraph">ONTAP 9.18.1은 NFSv4.1을 사용한 다중 경로 IO 지원을 도입했습니다. MPIO는 WAFL 파일 시스템에서 읽기를 처리하는 대신, 읽기 작업을 네트워크 도메인으로 이동시켜 다중 경로에 안전한 방식으로 처리되도록 합니다. 이 접근 방식은 컨텍스트 스위치를 줄여 순차 읽기 트래픽에서 전반적으로 더 큰 병렬 처리를 제공할 뿐만 아니라, WAFL을 우회하여 버퍼 관리의 오버헤드를 줄입니다. ONTAP 9.18.1에서 이는 NFSv4.1에 NFSv3보다 약 30%의 순차 읽기 이점을 제공했습니다. ONTAP 9.20.1부터 NFSv3는 동일한 MPIO 읽기 경로를 사용하며, NetApp 연구실 테스트에서 AFX의 NFSv3 읽기가 NFSv4.1 읽기와 일치하거나 이를 초과했습니다(<block ref="2edc3b6ea9804bd9a96d3d0444bfd32d" category="inline-xref-macro-rx"></block> 참조).</block>
+  <block id="7f31452352dd8a4d89a27c4c9a70e728" category="section-title">ONTAP 9.20.1에서 NFSv3의 다중 경로 IO 읽기</block>
+  <block id="f3f6a70e94b9652046711aebdbee0f60" category="paragraph">ONTAP 9.20.1에서는 9.18.1에서 NFSv4.1에 도입된 MPIO 읽기 경로가 NFSv3에도 적용됩니다. MPIO는 NFS 버전보다 대용량 블록 읽기 처리량에 더 큰 영향을 미칩니다. NetApp 내부 연구실 테스트 결과, MPIO를 사용했을 때 NFSv3와 NFSv4.1 모두에서 대용량 순차 읽기가 38–48% 향상되었습니다. 이 결과는 통제된 연구실 구성에서 얻은 것이며 성능을 보장하는 것은 아닙니다. 실제 성능 향상은 하드웨어, 네트워크, 클라이언트 및 워크로드 특성에 따라 달라지며, 실제 결과는 다를 수 있습니다. MPIO는 파일의 inode가 캐시되지 않았거나 네트워크 스레드가 바쁜 경우 표준 읽기 경로로 전환되므로, EDA 및 소프트웨어 빌드 등 메타데이터 사용량이 많은 워크로드에는 이점이 적습니다.</block>
+  <block id="b475ada110f01a1b97b755774c66a2c3" category="paragraph">당사의 성능 엔지니어링 팀은 표준 AI, EDA 및 소프트웨어 빌드 벤치마크의 성능을 비교하고 NetApp 연구실 테스트에서 이전 ONTAP 릴리스 대비 상당한 성능 향상을 측정했습니다.</block>
+  <block id="0e89fc2f3297b1b0302c33effb672d53" category="inline-link-macro">AFX 스토리지 시스템용 ONTAP 9.20.1의 새로운 기능</block>
+  <block id="59270adc5cc72e8a0c810aebfd537b60" category="list-text"><block ref="59270adc5cc72e8a0c810aebfd537b60" category="inline-link-macro-rx"></block></block>
+  <block id="43589db1384ea362818a04ac8c873a6c" category="inline-link-macro">ONTAP 9.20.1 AFX 릴리스 노트</block>
+  <block id="7a2857a99e381e23eef985ca1af15b17" category="paragraph">이 섹션에서는 NetApp AFX의 최신 업데이트 정보를 다루며, 새로운 릴리스가 나올 때마다 업데이트될 예정입니다. 새로운 정보를 확인하려면 정기적으로 이 페이지를 방문해 주시고, <block ref="5ed5052067dba0a0b9216fddae6bbee7" category="inline-link-macro-rx"></block> 및 <block ref="ee1f402c892dac49546e6fbc1d5fbce2" category="inline-link-macro-rx"></block>도 함께 확인해 보시기 바랍니다.</block>
+  <block id="8bb18ddb199c37bff0b2c376ec174d8a" category="paragraph">ONTAP 9.20.1RC1 (2026년 12월 기준)</block>
+  <block id="a61bc8f947a99e5b0798406465ec5210" category="section-title">ONTAP 9.20.1RC1</block>
+  <block id="a723b6a368d39c8d49c195613b8f0358" category="inline-link-macro">ONTAP 9.20.1의 새로운 기능</block>
+  <block id="f2f4d1f51b6a6f2e944a256c980ae2fa" category="paragraph">전체 변경 사항 목록은 <block ref="5ed5052067dba0a0b9216fddae6bbee7" category="inline-link-macro-rx"></block> 및 <block ref="e7823bb8d5f483c8b470cf2c12f2959c" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="f13a4e4e40471676e108815c17e51523" category="paragraph">NetApp AFX에 특화된 새로운 기능 및 개선 사항:</block>
+  <block id="221ed179f6ced66df47a030ecaf3e46e" category="list-text"><block ref="18c9955e6c471ad4b30eb411e1c74081" category="inline-link-macro-rx"></block> 확장성, 성능 및 안정성이 향상되어 새로 설치된 클러스터에서 기본적으로 사용할 수 있습니다</block>
+  <block id="6129cfc6e419640e2be5a9baca14ac5c" category="inline-link-macro">NFSv3용 다중 경로 IO(MPIO) 읽기</block>
+  <block id="c004af6ef969ecee30d1f044c4bfae80" category="list-text"><block ref="847358e28b8c2ebdeed0f7900d57dddf" category="inline-link-macro-rx"></block>, 이전에는 NFSv4.1에서만 사용 가능했습니다.</block>
+  <block id="d6dc6a55d4b9f97596ff0b1e5876907e" category="paragraph">통합 ONTAP 및 NetApp AFX의 새로운 기능 및 향상된 기능:</block>
+  <block id="0f51c1d24f4867d97e28740e0c48be47" category="paragraph">*데이터 보호*</block>
+  <block id="5f80b0ee9d91e0d66c4cb6b239b03984" category="list-text">통합 ONTAP에서 SnapMirror Synchronous 및 SnapMirror active sync의 규모가 HA 쌍당 400개에서 600개 볼륨으로 증가합니다. AFX에서 SnapMirror Synchronous는 클러스터당 600개 볼륨으로 증가하고, NAS용 SnapMirror active sync는 4노드 클러스터에서 600개 볼륨으로 증가합니다.</block>
+  <block id="abcd5f9b63aa5ee8815d6d83ae62ef0d" category="list-text">SnapMirror Cloud를 사용하여 원래 FlexVol 볼륨으로 제자리 복원</block>
+  <block id="b5af44e11df33c92d9554ff932cfb71d" category="list-text">일관성 그룹 LockVault(비 SnapLock 소스 일관성 그룹에서 SnapLock for SnapVault 대상 일관성 그룹으로)</block>
+  <block id="b3c2a85010628869c71a54b2a5605f85" category="list-text">관리자 권한의 SVM-DR 대상 볼륨에 대한 선택된<block ref="9f9fc58b577820fbcd41ff15739ed6f0" prefix=" " category="inline-code"></block> 속성 및 FlexGroup 구성 요소를 위한 선택적 빠른 재동기화를 포함한 SVM 재해 복구 향상</block>
+  <block id="c63731735994c076192869909b7ddc5f" category="paragraph">*성능 및 NAS*</block>
+  <block id="39da4f7a33b54512eadd6a2be4ea9ef1" category="inline-link-macro">적응형 교차 파일 순차 읽기</block>
+  <block id="4a8029164c0938779f86e5bb71b3a9e8" category="list-text"><block ref="16736684798b02b50e26945145f92524" category="inline-link-macro-rx"></block>, 이는 파일 간 사전 가져오기의 이점을 얻을 수 있는 디렉터리를 자동으로 감지하고 플랫폼에 따라 사전 가져오기 크기를 조정합니다.</block>
+  <block id="1a8610079b570e034f37bf024786ffca" category="inline-link-macro">대규모 디렉토리 지원</block>
+  <block id="285ebd6c1c2e0b9f6a70c30f2bf9a7ca" category="list-text"><block ref="3fd518877bf89249a2911e73148b4d68" category="inline-link-macro-rx"></block> 디렉터리당 최대 약 2,500만 개의 파일(최대 디렉터리 크기 4GB, 기본적으로 비활성화됨)</block>
+  <block id="43ec5855715fb80728c9570a8c8c0a9a" category="list-text">파일 열기 지연 시간을 줄이는 Windows 11 24H2 이상 클라이언트용 SMB 정규화 이름 쿼리</block>
+  <block id="937ec467d412e6b77067649701fba6f8" category="list-text">ESXi 9.0 이상 호스트가 UNMAP 작업을 실행할 때 VMware VAAI용 NetApp NFS 플러그인을 통한 VMware NFS 데이터스토어의 자동 공간 재확보</block>
+  <block id="d4ab948f780a3a31cff917bfac7e8d99" category="list-text">LDAP에 연결된 SVM에 대한 SID-UNIX ID 자동 변환(기본적으로 비활성화됨)</block>
+  <block id="7bf05136bb6a0c35b433ffe5b9c9f574" category="paragraph">*볼륨, FlexGroup 및 FlexCache*</block>
+  <block id="fc248f67fe278e530733c7b2beef22b0" category="inline-link-macro">FlexCache 확장성 증가</block>
+  <block id="449ed7cc0688bf9aa47a70033e71c038" category="list-text"><block ref="4c9b975f80819e4a2bb7b3331b8ba727" category="inline-link-macro-rx"></block> 오리진당 최대 200개의 캐시와 오리진당 50개의 라이트백 캐시</block>
+  <block id="a8292c09913c6bf2ab583a9c0e864d80" category="list-text">FlexCache와 원본 볼륨 간에 교환되는 데이터에 대한 FlexCache 볼륨 메트릭은 REST API를 통해 보고됩니다.</block>
+  <block id="74e7cb9293ae28875a8070d947bba699" category="list-text">FlexCache 볼륨의 NVFAIL 지원</block>
+  <block id="8cd7cce5b64c50f106cde5ae1731fb39" category="inline-link-macro">개선된 FlexGroup 프로비저닝</block>
+  <block id="bd4cdf1b4c20baba651c1d9c015ffd6d" category="list-text"><block ref="06de3518a24bb23e27b5f5c53f0ea75d" category="inline-link-macro-rx"></block>, 표준 및 성능 스토리지 프로파일 포함</block>
+  <block id="de88e94635b63565ec1bf570f4e036e7" category="inline-link-macro">재확보 가능 공간 계산</block>
+  <block id="818f9794c43b44c8eb47b78063a93d54" category="list-text"><block ref="ad0ace81df283092e7f1354e0584fe99" category="inline-link-macro-rx"></block> FlexGroup 볼륨에서 스냅샷을 삭제하기 전에</block>
+  <block id="0d8b9504a619baa1930c6ef3734f12b4" category="list-text">NAS 클라이언트를 위한 더 빠른 비동기 삭제 및 공간 재확보</block>
+  <block id="8f0a92a342594ceeb62582c746b34c2e" category="list-text">파일 시스템 분석은 스캔 및 파일 시스템 탐색기 탐색 중 디렉터리 액세스 시간을 보존합니다</block>
+  <block id="04d737333774adefb9817d0115bab79b" category="paragraph">*스토리지 효율성*</block>
+  <block id="a99b1ec10a1cc1736e91b764e32dbda6" category="inline-link-macro">자동 중복 제거 스케줄러 개선 사항</block>
+  <block id="61884d9220df46751431637fa4916ff6" category="list-text"><block ref="f974c360cecc358e5d65b280f52873e0" category="inline-link-macro-rx"></block> 클라이언트 I/O 여유 공간이 있는 경우 노드당 최대 8개의 동시 백그라운드 중복 제거 세션을 허용합니다.</block>
+  <block id="0639fc39bcd40bedd11a44ac1863c57c" category="inline-link-macro">스토리지 효율성 보고</block>
+  <block id="fb448388d026f6664e98793a841099fd" category="list-text"><block ref="a4f1854b7bedeb3dcc659ff84cbf002c" category="inline-link-macro-rx"></block> 축소 가능한 데이터만을 기준으로 함(데이터 축소 비율)</block>
+  <block id="f6782198995cfd0b7a5befef27bc20c2" category="inline-link-macro">읽기 지연 시간 및 CPU 사용량 감소</block>
+  <block id="06563b8e2bf6423ec6799795f879a70c" category="list-text"><block ref="9fbdd4d71cc7c2b5250f2a7079b7b4f0" category="inline-link-macro-rx"></block> 데이터가 AFF 또는 FAS 시스템에서 AFX로 마이그레이션된 후(통합 ONTAP에서 QuickAssist 기술이 없는 시스템에서 해당 기술이 있는 시스템으로 마이그레이션한 후)</block>
+  <block id="1e1fe2d30ed5bb9c5276dddb65f4ce65" category="paragraph">*보안*</block>
+  <block id="76f2aae1c442185345e80f61c57eba03" category="list-text">ARP 관리 스냅샷에서 탐지 및 경고를 분리하는 경고 전용 모드를 포함한 자율형 랜섬웨어 보호(ARP/AI) 스냅샷 대응 정책</block>
+  <block id="2179134ef24c3b6dc611bbbc0d00aee5" category="list-text">Microsoft Entra ID, ADFS, Active Directory 또는 LDAP 그룹을 사용하는 다중 관리자 검증 승인 그룹</block>
+  <block id="df3a5e0536d7bc42b8e0fa71bf5b6696" category="list-text">데이터 SVM에서 외부 키 관리자가 활성화된 경우 볼륨 암호화 키의 자동 마이그레이션</block>
+  <block id="9b399ea42fc092bd35ae99dd079aa048" category="list-text">SNMPv3 SHA-512 인증</block>
+  <block id="45ee1e36171615e4a173a9cd1a13bd8d" category="paragraph">*FPolicy 및 ONTAP S3*</block>
+  <block id="7cd43cb0865ee7dd55dbc96df3459a4d" category="list-text">NFSv4.2 확장 속성 및 보안 레이블 이벤트, 그리고 ONTAP S3 오브젝트 이벤트에 대한 FPolicy 지원</block>
+  <block id="a012e33a10ac5c0b512b628585b23536" category="list-text">보존 기반 복구 기간을 제공하는 오브젝트가 포함된 버킷의 ONTAP S3 예약 삭제</block>
+  <block id="72d3d019f10a17c3257dd39fe9d7a14d" category="list-text">ONTAP S3의 구성 가능한 기본 버킷 크기, FlexCache 볼륨(FlexVol 원본 사용)의 S3 NAS 버킷(서버 측 복사 포함), FlexVol 볼륨의 S3 NAS 버킷을 사용하는 SVM용 SVM 마이그레이션 및 초기 S3 체크섬 지원</block>
+  <block id="20116461015a57d72815be4475869d76" category="paragraph">*System Manager*</block>
+  <block id="c6b18724ce5982551e8cbb59c3a0fdd7" category="list-text">인증서 및 암호 만료 알림 및 추가 AutoSupport 알림</block>
+  <block id="c8e2479e463b4fd5e13d423ee9d5708d" category="admonition">32노드 AFX 클러스터를 ONTAP 9.20.1RC 릴리스로 업그레이드하는 것은 지원되지 않습니다. 32노드 클러스터를 업그레이드하기 전에 승인된 9.20.1 릴리스를 기다리십시오.</block>
+  <block id="10414538e85e6dfa00e58b74aa9819d3" category="section-title">ONTAP 9.19.1 패치 릴리스</block>
+  <block id="d29f802e633359797e598728c15d5130" category="list-text">*ONTAP 9.19.1P3*: <block ref="18c9955e6c471ad4b30eb411e1c74081" category="inline-link-macro-rx"></block>은(는) StorageGRID 또는 ONTAP S3를 용량 계층으로 사용하는 새로 설치된 ONTAP 9.19.1 클러스터에서 프로덕션 용도로 지원됩니다.</block>
+  <block id="33183dbc6eb6f2f39327c931cebda55b" category="inline-link-macro">32노드 엔터프라이즈 기능 세트</block>
+  <block id="f0222080c5de900c44cb82d25b6328e6" category="list-text">*ONTAP 9.19.1P5*: <block ref="0b77ff8b34e795667ab913fd22bb3b56" category="inline-link-macro-rx"></block>. 자격 검증이 32노드 AFX 클러스터를 9.19.1GA의 제한된 기능 세트에서 대부분의 ONTAP 9.19.1 기능으로 확장하며, Cisco Nexus 9808 클러스터 스위치에 대한 지원을 추가합니다. <block ref="d9bc383eb00b63c6a07cec941270a297" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
+  <block id="64500d2f1eb952270058fcdc56fc55cb" category="inline-link-macro">SnapMirror NAS용 활성 동기화</block>
+  <block id="2d6569599862255f45ffa5e9a7d32edc" category="list-text"><block ref="622f2fe39b429144606a8967a82c8906" category="inline-link-macro-rx"></block> 4노드 AFX 클러스터의 FlexVol 볼륨에 대해 NFS 및 SMB를 사용하는 SVM 레벨에서, 기본 클러스터에서만 읽기/쓰기 액세스가 허용됩니다.</block>
+  <block id="3465eff51cce8f407d096d4c73c829dc" category="cell">버전 1.2</block>
+  <block id="5670e575d1e3626b742659cb48289ee6" category="cell">2026년 12월</block>
+  <block id="b4276f45bfc4e522e747b8ef34aa17c3" category="cell">ONTAP 9.19.1 패치 릴리스 및 ONTAP 9.20.1RC1에 맞춰 이 기술 보고서를 업데이트했습니다. FabricPool 티어링 페이지, 9.19.1P5의 32노드 엔터프라이즈 기능 세트 세부 정보, Cisco Nexus 9808 지원, 그리고 ONTAP 9.20.1의 기능, 성능 및 제한 사항 업데이트를 추가했습니다. 하드웨어, 스토리지 효율성, FlexGroup 및 벤치마크 지침을 업데이트하고 전반적으로 정확성과 명확성을 개선했습니다.</block>
+  <block id="815abd1e09fac42cdb2a2a637dea2058" category="paragraph">ONTAP은 많은 엔터프라이즈 애플리케이션 및 데이터베이스 기술의 데이터 관리 및 데이터 보호를 위한 기반입니다. 다음 기술 보고서는 Microsoft SQL Server, MySQL, Oracle, PostgreSQL 및 SAP HANA에 대한 NetApp 권장 사례 및 구현 절차에 대한 지침을 제공합니다.</block>
 </blocks>

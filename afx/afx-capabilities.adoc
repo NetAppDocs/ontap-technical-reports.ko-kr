@@ -44,7 +44,7 @@ NetApp AFX의 네트워킹 스택은 통합 ONTAP와 동일합니다.
 [[security]]
 == 보안
 
-NetApp AFX는 ONTAP를 실행하므로 ONTAP와 동일한 보안을 사용합니다. 모든 암호화 모듈이 동일하므로 인증 프로세스가 완료되면 보안 인증도 동일합니다. NetApp AFX는 통합 ONTAP와 동일한 보안 암호를 지원합니다.
+NetApp AFX는 ONTAP을 실행하므로 ONTAP과 동일한 보안을 사용합니다. NetApp AFX는 통합 ONTAP과 동일한 암호화 모듈을 사용합니다. FIPS 140 인증은 제품이 아닌 암호화 모듈에 적용되므로 NetApp AFX의 현재 인증 상태에 대해서는 NetApp 계정 팀에 문의하십시오. NetApp AFX는 또한 통합 ONTAP과 동일한 보안 암호 지원을 활용합니다.
 
 또한 NetApp AFX는 다음을 포함하되 이에 국한되지 않는 통합 ONTAP에서 제공하는 많은 보안 기능을 지원합니다.
 
@@ -70,7 +70,13 @@ NetApp AFX는 ONTAP를 실행하므로 ONTAP와 동일한 보안을 사용합니
 
 NetApp AFX는 통합 ONTAP와 동일한 스냅샷 및 복제 기술을 활용하며, 이러한 기능의 작동 방식에 큰 변화는 없습니다. 실제로 AFX는 기존에 익숙한 link:https://docs.netapp.com/us-en/ontap/data-protection/compatible-ontap-versions-snapmirror-concept.html["규칙 및 구성"^]를 사용하여 통합 ONTAP 시스템과의 복제를 수행할 수 있습니다.
 
-AFX에서 복제와 관련하여 유일한 예외는 FlexGroup 볼륨을 통합 ONTAP 시스템으로 복제하는 경우입니다. 이 경우 대상 통합 ONTAP 시스템은 고급 용량 균형 조정(Advanced Capacity Balancing)을 지원하기 위해 ONTAP 9.16.1 이상 버전을 실행해야 합니다.
+AFX에는 몇 가지 복제 관련 고려 사항이 있습니다:
+
+* 통합 ONTAP 시스템으로 복제되는 FlexGroup 볼륨은 고급 용량 균형 조정을 지원하기 위해 대상에서 ONTAP 9.16.1 이상을 실행해야 합니다.
+* SnapMirror 액티브 동기화는 4노드 AFX 클러스터에서만 FlexVol 볼륨을 지원합니다.
+* SnapMirror Synchronous는 최대 24개 노드로 구성된 AFX 클러스터에서 지원되며, 대용량 디렉터리 지원이 활성화된 볼륨에서는 지원되지 않습니다.
+* 더 큰 클러스터에 대한 다른 제한 사항은 link:afx-architecture-cluster-scale.html#32-node-feature-exceptions["32노드 기능 예외"]을(를) 참조하십시오.
+
 
 
 

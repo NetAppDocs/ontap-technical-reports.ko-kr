@@ -11,7 +11,7 @@ summary: 이 페이지는 NetApp AFX의 최신 업데이트 정보를 제공하�
 
 
 [role="lead"]
-이 섹션에서는 NetApp AFX의 최신 업데이트 정보를 제공하며, 새로운 릴리스가 나올 때마다 업데이트될 예정입니다. 새로운 정보를 확인하려면 정기적으로 이 페이지를 방문해 주세요. 또한 link:https://docs.netapp.com/us-en/ontap-afx/release-notes/whats-new-9191.html["ONTAP 9.19.1 AFX 릴리스 노트"^]도 확인해 보십시오.
+이 섹션에서는 NetApp AFX의 최신 업데이트 정보를 다루며, 새로운 릴리스가 나올 때마다 업데이트될 예정입니다. 새로운 정보를 확인하려면 정기적으로 이 페이지를 방문해 주시고, link:https://docs.netapp.com/us-en/ontap-afx/release-notes/whats-new-9201.html["ONTAP 9.20.1 AFX 릴리스 노트"^] 및 link:https://docs.netapp.com/us-en/ontap-afx/release-notes/whats-new-9191.html["ONTAP 9.19.1 AFX 릴리스 노트"^]도 함께 확인해 보시기 바랍니다.
 
 
 
@@ -20,7 +20,94 @@ summary: 이 페이지는 NetApp AFX의 최신 업데이트 정보를 제공하�
 
 최신 릴리스:
 
-ONTAP 9.19.1GA (2026년 8월 기준)
+ONTAP 9.20.1RC1 (2026년 12월 기준)
+
+
+
+[[ontap-9-20-1rc1]]
+=== ONTAP 9.20.1RC1
+
+전체 변경 사항 목록은 link:https://docs.netapp.com/us-en/ontap-afx/release-notes/whats-new-9201.html["ONTAP 9.20.1 AFX 릴리스 노트"^] 및 link:https://docs.netapp.com/us-en/ontap/release-notes/index.html["ONTAP 9.20.1의 새로운 기능"^]을(를) 참조하십시오.
+
+NetApp AFX에 특화된 새로운 기능 및 개선 사항:
+
+* link:afx-architecture-fabricpool.html["FabricPool 티어링"] 확장성, 성능 및 안정성이 향상되어 새로 설치된 클러스터에서 기본적으로 사용할 수 있습니다
+* link:afx-performance.html#nfsv3-mpio-9201["NFSv3용 다중 경로 IO(MPIO) 읽기"], 이전에는 NFSv4.1에서만 사용 가능했습니다.
+
+
+통합 ONTAP 및 NetApp AFX의 새로운 기능 및 향상된 기능:
+
+*데이터 보호*
+
+* 통합 ONTAP에서 SnapMirror Synchronous 및 SnapMirror active sync의 규모가 HA 쌍당 400개에서 600개 볼륨으로 증가합니다. AFX에서 SnapMirror Synchronous는 클러스터당 600개 볼륨으로 증가하고, NAS용 SnapMirror active sync는 4노드 클러스터에서 600개 볼륨으로 증가합니다.
+* SnapMirror Cloud를 사용하여 원래 FlexVol 볼륨으로 제자리 복원
+* 일관성 그룹 LockVault(비 SnapLock 소스 일관성 그룹에서 SnapLock for SnapVault 대상 일관성 그룹으로)
+* 관리자 권한의 SVM-DR 대상 볼륨에 대한 선택된 `volume modify` 속성 및 FlexGroup 구성 요소를 위한 선택적 빠른 재동기화를 포함한 SVM 재해 복구 향상
+
+
+*성능 및 NAS*
+
+* link:afx-performance.html#aggressive-read-ahead["적응형 교차 파일 순차 읽기"], 이는 파일 간 사전 가져오기의 이점을 얻을 수 있는 디렉터리를 자동으로 감지하고 플랫폼에 따라 사전 가져오기 크기를 조정합니다.
+* link:afx-limits.html["대규모 디렉토리 지원"] 디렉터리당 최대 약 2,500만 개의 파일(최대 디렉터리 크기 4GB, 기본적으로 비활성화됨)
+* 파일 열기 지연 시간을 줄이는 Windows 11 24H2 이상 클라이언트용 SMB 정규화 이름 쿼리
+* ESXi 9.0 이상 호스트가 UNMAP 작업을 실행할 때 VMware VAAI용 NetApp NFS 플러그인을 통한 VMware NFS 데이터스토어의 자동 공간 재확보
+* LDAP에 연결된 SVM에 대한 SID-UNIX ID 자동 변환(기본적으로 비활성화됨)
+
+
+*볼륨, FlexGroup 및 FlexCache*
+
+* link:afx-limits.html["FlexCache 확장성 증가"] 오리진당 최대 200개의 캐시와 오리진당 50개의 라이트백 캐시
+* FlexCache와 원본 볼륨 간에 교환되는 데이터에 대한 FlexCache 볼륨 메트릭은 REST API를 통해 보고됩니다.
+* FlexCache 볼륨의 NVFAIL 지원
+* link:afx-architecture-flexgroup.html#flexgroup-9201["개선된 FlexGroup 프로비저닝"], 표준 및 성능 스토리지 프로파일 포함
+* link:afx-architecture-flexgroup.html#flexgroup-9201["재확보 가능 공간 계산"] FlexGroup 볼륨에서 스냅샷을 삭제하기 전에
+* NAS 클라이언트를 위한 더 빠른 비동기 삭제 및 공간 재확보
+* 파일 시스템 분석은 스캔 및 파일 시스템 탐색기 탐색 중 디렉터리 액세스 시간을 보존합니다
+
+
+*스토리지 효율성*
+
+* link:afx-architecture-storage-efficiency.html#storage-efficiency-9201["자동 중복 제거 스케줄러 개선 사항"] 클라이언트 I/O 여유 공간이 있는 경우 노드당 최대 8개의 동시 백그라운드 중복 제거 세션을 허용합니다.
+* link:afx-architecture-storage-efficiency.html#storage-efficiency-9201["스토리지 효율성 보고"] 축소 가능한 데이터만을 기준으로 함(데이터 축소 비율)
+* link:afx-architecture-storage-efficiency.html#storage-efficiency-9201["읽기 지연 시간 및 CPU 사용량 감소"] 데이터가 AFF 또는 FAS 시스템에서 AFX로 마이그레이션된 후(통합 ONTAP에서 QuickAssist 기술이 없는 시스템에서 해당 기술이 있는 시스템으로 마이그레이션한 후)
+
+
+*보안*
+
+* ARP 관리 스냅샷에서 탐지 및 경고를 분리하는 경고 전용 모드를 포함한 자율형 랜섬웨어 보호(ARP/AI) 스냅샷 대응 정책
+* Microsoft Entra ID, ADFS, Active Directory 또는 LDAP 그룹을 사용하는 다중 관리자 검증 승인 그룹
+* 데이터 SVM에서 외부 키 관리자가 활성화된 경우 볼륨 암호화 키의 자동 마이그레이션
+* SNMPv3 SHA-512 인증
+
+
+*FPolicy 및 ONTAP S3*
+
+* NFSv4.2 확장 속성 및 보안 레이블 이벤트, 그리고 ONTAP S3 오브젝트 이벤트에 대한 FPolicy 지원
+* 보존 기반 복구 기간을 제공하는 오브젝트가 포함된 버킷의 ONTAP S3 예약 삭제
+* ONTAP S3의 구성 가능한 기본 버킷 크기, FlexCache 볼륨(FlexVol 원본 사용)의 S3 NAS 버킷(서버 측 복사 포함), FlexVol 볼륨의 S3 NAS 버킷을 사용하는 SVM용 SVM 마이그레이션 및 초기 S3 체크섬 지원
+
+
+*System Manager*
+
+* 인증서 및 암호 만료 알림 및 추가 AutoSupport 알림
+
+
+
+NOTE: 32노드 AFX 클러스터를 ONTAP 9.20.1RC 릴리스로 업그레이드하는 것은 지원되지 않습니다. 32노드 클러스터를 업그레이드하기 전에 승인된 9.20.1 릴리스를 기다리십시오.
+
+
+
+[[ontap-9-19-1-patch-releases]]
+=== ONTAP 9.19.1 패치 릴리스
+
+* *ONTAP 9.19.1P3*: link:afx-architecture-fabricpool.html["FabricPool 티어링"]은(는) StorageGRID 또는 ONTAP S3를 용량 계층으로 사용하는 새로 설치된 ONTAP 9.19.1 클러스터에서 프로덕션 용도로 지원됩니다.
+* *ONTAP 9.19.1P5*: link:afx-architecture-cluster-scale.html#cluster-scale-and-expansion["32노드 엔터프라이즈 기능 세트"]. 자격 검증이 32노드 AFX 클러스터를 9.19.1GA의 제한된 기능 세트에서 대부분의 ONTAP 9.19.1 기능으로 확장하며, Cisco Nexus 9808 클러스터 스위치에 대한 지원을 추가합니다. link:afx-architecture-cluster-scale.html#32-node-feature-exceptions["32노드 기능 예외"]을 참조하십시오.
+
+
+
+
+[[ontap-9-19-1ga]]
+=== ONTAP 9.19.1GA
 
 NetApp AFX의 새로운 기능:
 
@@ -30,6 +117,7 @@ NetApp AFX의 새로운 기능:
 * link:afx-architecture-cluster-scale.html#cluster-scale-and-expansion["32개 노드 지원"] (참고 항목 link:afx-limits.html["최대값 및 제한값"])
 * link:afx-limits.html["32PB 지원"]
 * link:afx-limits.html["FlexGroup 볼륨당 512개의 구성 볼륨"]
+* link:afx-architecture-feature-support.html["SnapMirror NAS용 활성 동기화"] 4노드 AFX 클러스터의 FlexVol 볼륨에 대해 NFS 및 SMB를 사용하는 SVM 레벨에서, 기본 클러스터에서만 읽기/쓰기 액세스가 허용됩니다.
 
 
 
@@ -39,6 +127,9 @@ NetApp AFX의 새로운 기능:
 
 |===
 | 버전 | 날짜 | 문서 버전 기록 
+
+
+| 버전 1.2 | 2026년 12월 | ONTAP 9.19.1 패치 릴리스 및 ONTAP 9.20.1RC1에 맞춰 이 기술 보고서를 업데이트했습니다. FabricPool 티어링 페이지, 9.19.1P5의 32노드 엔터프라이즈 기능 세트 세부 정보, Cisco Nexus 9808 지원, 그리고 ONTAP 9.20.1의 기능, 성능 및 제한 사항 업데이트를 추가했습니다. 하드웨어, 스토리지 효율성, FlexGroup 및 벤치마크 지침을 업데이트하고 전반적으로 정확성과 명확성을 개선했습니다. 
 
 
 | 버전 1.1 | 2026년 8월 | ONTAP 9.19.1GA에 맞춰 이 기술 보고서를 업데이트했습니다. 새로운 AFX 기능, 32노드 및 32PB 확장성, AFX 1K 및 AFX 2K 성능 및 하드웨어, 클러스터 스위치 및 쉘프 크기 조정, 업데이트된 플랫폼 제한 사항, 성능 벤치마크 팁 페이지, 그리고 제품 설명서 링크가 포함되어 있습니다. 

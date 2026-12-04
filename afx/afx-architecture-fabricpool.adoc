@@ -1,0 +1,99 @@
+---
+sidebar: sidebar 
+permalink: afx/afx-architecture-fabricpool.html 
+keywords: netapp afx, fabricpool, tiering, capacity tier, object store, storagegrid, ontap s3 
+summary: FabricPool 계층화가 NetApp AFX에서 어떻게 작동하는지, 어떤 릴리스에서 이를 지원하는지, 그리고 통합 ONTAP과 다른 요구 사항 및 제한 사항에 대해 알아보십시오. 
+---
+= FabricPool 티어링
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/afx/
+
+
+[role="lead"]
+ONTAP 9.19.1P3부터 NetApp AFX는 스토리지 가용 영역에서 비활성(콜드) 데이터를 비용이 저렴한 오브젝트 스토리지 용량 계층으로 계층화하는 FabricPool을 지원합니다. FabricPool은 ONTAP 9.19.1GA에서 기술 미리 보기로 제공되었습니다.
+
+
+
+[[release-support]]
+[[fabricpool-release-support]]
+== 릴리스 지원
+
+AFX 기반 FabricPool은 단계적으로 제공되었습니다:
+
+* *ONTAP 9.19.1GA*: 기술 미리보기 전용입니다. 이 기능은 명시적인 활성화가 필요했으며 프로덕션 환경에서는 지원되지 않았습니다.
+* *ONTAP 9.19.1P3 이상*: AFX에서 FabricPool에 대한 프로덕션 지원.
+* *ONTAP 9.20.1*: FabricPool은 별도의 활성화 단계 없이 AFX에서 기본적으로 사용할 수 있으며, 확장성, 성능 및 안정성 향상을 포함합니다. FabricPool은 여전히 ONTAP 9.19.1 이상으로 새로 설치된 클러스터가 필요합니다. 오브젝트 스토어를 구성하고 각 볼륨에 계층화 정책을 설정하기 전까지는 데이터가 계층화되지 않습니다. 기본 계층화 정책은  `none`입니다.
+
+
+
+
+[[how-fabricpool-differs-on-afx]]
+== AFX에서 FabricPool이 어떻게 다른지
+
+AFX의 FabricPool은 통합 ONTAP과 동일한 핵심 동작을 유지합니다. 즉, 계층화는 자동적이고 정책 기반이며 클라이언트에게 투명하게 이루어지고, 데이터가 계층 간에 이동할 때 스토리지 효율성 절감 효과가 유지됩니다. 그러나 AFX에는 물리적 애그리게이트가 없고 데이터를 복사하지 않고 노드 간에 볼륨이 이동하기 때문에, FabricPool의 여러 측면이 다르게 작동합니다.
+
+|===
+| 영역 | 통합 ONTAP | NetApp AFX 
+
+
+| 오브젝트 저장소 범위 | 애그리게이트별로 구성 및 연결됨 | 클러스터 전체에 대해 한 번 구성되며, 클러스터당 하나의 오브젝트 스토어 구성이 필요합니다. 
+
+
+| 워크플로 첨부 | `storage aggregate object-store attach` 애그리게이트당 | `cluster object-store config create` 한 번에 구성을 생성하고 전체 클러스터를 연결합니다. 
+
+
+| 연결 후 기본 티어링 정책 | 일반적으로 `snapshot-only` | `none` 데이터를 계층화하려면 각 볼륨에 계층화 정책을 설정해야 합니다. 
+
+
+| 지원되는 용량 계층 | StorageGRID, ONTAP S3 및 퍼블릭 클라우드 제공업체 | StorageGRID 및 ONTAP S3 전용 
+
+
+| 온도 추적 | 각 애그리게이트 블록별로 별도의 냉각 스캔을 실시합니다. | 각 볼륨 블록별로, 티어링 스캔에 냉각이 통합되어 있습니다. 
+
+
+| 볼륨 이동 | 이동 후 콜드 데이터는 대상 애그리게이트의 소유가 됩니다. | 제로 카피 볼륨 이동은 용량 계층에 계층화된 오브젝트를 그대로 유지합니다 
+|===
+오브젝트 저장소 구성 후 볼륨에서 계층화를 활성화하려면 계층화 정책을 설정하십시오:
+
+[listing]
+----
+AFX::> volume modify -vserver <svm> -volume <volume> -tiering-policy <auto|snapshot-only|all>
+----
+계층형 용량은  `cluster space show`에서 스토리지 가용 영역 용량과 함께 보고됩니다.
+
+
+
+[[requirements]]
+[[fabricpool-requirements]]
+== 요구 사항
+
+* AFX의 FabricPool은 ONTAP 9.19.1 이상 버전으로 새로 설치된 클러스터에서만 구성할 수 있습니다. ONTAP 9.18.1 이전 버전에서 업그레이드된 클러스터는 이전 디스크 블록 포맷을 사용하므로 FabricPool을 활성화할 수 없습니다. 디스크 포맷 업그레이드 경로는 없습니다.
+* 클러스터의 모든 노드는 FabricPool 지원 릴리스를 실행해야 합니다. 릴리스 버전이 혼합된 클러스터에서는 FabricPool을 생성할 수 없으며, 이전 릴리스를 실행하는 노드는 FabricPool이 활성화된 클러스터에 참여할 수 없습니다.
+* 용량 계층은 NetApp StorageGRID 또는 ONTAP S3여야 합니다.
+
+
+
+
+[[limitations-and-considerations]]
+[[fabricpool-limitations]]
+== 제한 사항 및 고려 사항
+
+* *단방향 구성*: 오브젝트 저장소 구성이 생성된 후에는 삭제할 수 없으며, 클러스터를 오브젝트 저장소에서 분리할 수 없습니다. 이는 통합 ONTAP과 동일한 분리 동작입니다.
+* *되돌리기*: FabricPool이 구성된 클러스터를 AFX에서 FabricPool을 지원하지 않는 릴리스로 되돌릴 수 없습니다.
+* *단일 오브젝트 저장소*: 클러스터당 하나의 오브젝트 저장소 구성만 지원됩니다. FabricPool Mirror 및 MetroCluster는 지원되지 않습니다.
+* *퍼블릭 클라우드*: 퍼블릭 클라우드 오브젝트 저장소(AWS, Azure, Google Cloud)로의 티어링은 지원되지 않습니다.
+* *볼륨 이동*: 용량 계층으로의 최적화된(복사 기반) 볼륨 이동은 지원되지 않습니다. 표준 제로 카피 볼륨 이동은 지원됩니다.
+* *지원되지 않는 FabricPool 기능*: 오브젝트 태깅, 클라우드 데이터 보고(비활성 데이터 보고) 워크플로 및 용량 계층 공간 균형 조정은 지원되지 않습니다.
+* *용량 계층 규모*: 용량 계층 공간은 클러스터의 노드 수에 따라 확장됩니다. 소규모 클러스터는 대규모 클러스터보다 최대 용량 계층 크기가 더 작습니다.
+* *자동화*: 통합 ONTAP의 애그리게이트 수준 `storage aggregate object-store` 명령을 위해 작성된 스크립트는 AFX의 클러스터 수준 오브젝트 저장소 명령을 사용하도록 업데이트해야 합니다.
+
+
+FabricPool 개념 및 계층화 정책에 대한 자세한 내용은 link:https://docs.netapp.com/us-en/ontap/concepts/fabricpool-concept.html["ONTAP의 FabricPool"^]을(를) 참조하십시오.
+
+[cols="1,1"]
+|===
+
+
+| link:afx-architecture-feature-support.html["이전: ONTAP 기능 지원 변경 사항"] | link:afx-architecture-flexgroup.html["다음: FlexGroup 관리 개선 사항"] 
+|===

@@ -36,9 +36,31 @@ NetApp AFX는 단일 스토리지 가용 영역에 용량을 제공하며, 이�
 
 image:image23.png["이미지"]
 
+
+
+[[flexgroup-changes-in-ontap-9-20-1]]
+[[flexgroup-9201]]
+== ONTAP 9.20.1의 FlexGroup 변경 사항
+
+ONTAP 9.20.1은 FlexGroup 프로비저닝에 스토리지 프로파일을 추가합니다.  `-storage-profile`을  `volume create`와 함께 지정하거나(또는 System Manager 및 REST API의 스토리지 프로파일 설정 사용) 두 가지 프로파일 중 하나를 선택합니다.
+
+* *standard* -- 기존 AFX 동작입니다. ONTAP은 노드당 10개의 구성 요소를 생성하며, 각 구성 요소가 권장 최소 크기인 100GB를 충족하도록 더 작은 FlexGroup 볼륨에 대해서는 그 수를 줄입니다.
+* *성능* -- ONTAP은 노드당 항상 10개의 구성 요소를 모두 생성하므로 FlexGroup 볼륨은 최소 100GB × 10 × 노드 수(예: 4노드 클러스터의 경우 4TB) 이상이어야 합니다. 이 크기 미만으로 생성하면 구성 요소 수를 줄여 사용하는 대신 실패합니다. 또한 ONTAP은 최소 처리량 하한값만 있고 상한값은 없는 사전 정의된 QoS 정책 그룹을 연결하므로 경합 상황에서 볼륨의 우선순위가 지정됩니다. 이 프로필은 사용자 지정 QoS 정책 그룹과 함께 사용할 수 없습니다.
+
+
+ONTAP 9.20.1에서는 스토리지 프로필이 생성 시 설정되며 이후에는 변경할 수 없습니다.
+
+ONTAP 9.20.1은 또한 FlexGroup 볼륨에서 스냅샷 세트를 삭제할 때 회수되는 공간의 양을 계산합니다.  `volume snapshot compute-reclaimable`, System Manager의 *회수 가능 공간 계산* 작업 또는 비동기 작업으로 계산을 실행하는 REST API를 사용하십시오. 다음 사항에 유의하십시오.
+
+* 결과는 지정된 스냅샷을 모두 한꺼번에 삭제하여 확보된 공간이며, 각 스냅샷의 개별 값의 합이 아닙니다.
+* 요청에는 최대 256개의 스냅샷이 포함될 수 있으며, 볼륨당 한 번에 하나의 계산만 실행됩니다.
+* FlexCache 원본 또는 캐시 볼륨에서는 계산이 지원되지 않습니다.
+* 클러스터의 모든 노드는 ONTAP 9.20.1을 실행해야 합니다.
+
+
 [cols="1,1"]
 |===
 
 
-| link:afx-architecture-feature-support.html["이전: ONTAP 기능 지원 변경 사항"] | link:afx-architecture-volume-moves.html["다음: 볼륨 이동"] 
+| link:afx-architecture-fabricpool.html["이전: FabricPool 계층화"] | link:afx-architecture-volume-moves.html["다음: 볼륨 이동"] 
 |===
